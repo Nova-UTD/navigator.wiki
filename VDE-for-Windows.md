@@ -4,6 +4,7 @@
 - Docker and Docker Compose
     - Both can be easily installed [here](https://hub.docker.com/editions/community/docker-ce-desktop-windows/) (Compose is included with Docker for Windows)
     - You'll need to follow instructions in the Docker for Windows app to install WSL and the [WSL system backend](https://docs.docker.com/docker-for-windows/wsl/).
+    - The Ubuntu distro for WSL is recommended, and can be downloaded [here](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6).
 - Git (download [here](https://git-scm.com/download/win), install with defaults settings)
 
 ## Installing from prebuilt images
