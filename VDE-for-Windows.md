@@ -29,13 +29,7 @@ If you don't have a 64-bit computer or you want to modify VDE to suit your needs
 If everything goes well, you should now be inside the VDE container. Congratulations, you're ready to develop! 🎉🎉🎉
 
 ## Rebuilding Autoware.Auto (if you ever need to)
-_**Note:** Autoware.Auto is now built automatically when you run `colcon build`. These instructions will simply rebuild it._
-1. Are you inside the container? Your terminal will have "docker@..." if you're inside. If not, run `./start.sh`
-2. Clone the official Autoware.Auto Git repo using `cd ~ && git clone https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto.git`
-3. Move into the Autoware repo using `cd ~/AutowareAuto`
-4. Source your ROS installation using `source /opt/ros/foxy/setup.bash` The build **will fail** if you forget this.
-5. Finally run `colcon build`. This will take a while to finish.
-At this point, your environment setup is complete. More information about building Autoware.Auto can be found [here](https://autowarefoundation.gitlab.io/autoware.auto/AutowareAuto/building.html)
+_**Note:** Autoware.Auto is now built automatically when you run `colcon build`. These instructions will simply rebuild it._ Please refer to the repository README.md for up-to-date instructions.
 
 # Notes
 - By default, the home directory inside the container is linked to a folder called "vdehome" in the host user's home folder. You'll see this in docker-compose.yml on the line `${HOME}/vdehome:/home/docker/`. This means that any file you place in the home directory will be saved.
