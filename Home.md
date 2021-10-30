@@ -1,4 +1,4 @@
-> Have you seen our website? https://Nova-utd.github.io
+> Have you seen our website? https://Nova-UTD.github.io
 
 This wiki holds information only useful to our team. If you're a member of the public, you might find our website more useful.
 
