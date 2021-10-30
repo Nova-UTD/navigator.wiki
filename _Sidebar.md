@@ -6,14 +6,7 @@
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
 - [Code Standards and Guidelines](https://github.com/Nova-UTD/navigator/wiki/Code-Standards-and-Guidelines)
 
-**🔰 Demo 1: First Drive**
-   - [Overview](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
-   - [Target structure](https://github.com/Nova-UTD/navigator/wiki/Demo-1---Target-structure)
-   - [Demo 0a structure](https://github.com/Nova-UTD/navigator/wiki/Demo-0a-structure)
-   - [Swimlane](https://github.com/Nova-UTD/navigator/wiki/Swimlane)
-   - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
-   - [PID Controller](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
-   - [Test area](https://github.com/Nova-UTD/navigator/wiki/Test-area-overview)
+[**🔰 Demo 1: First Drive**](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
 
 **Demo 2: Grand Tour**
    - [Overview](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
