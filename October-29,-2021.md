@@ -31,6 +31,8 @@ We'll get better at estimating difficulty as our project matures, but for our fi
 
 - An issue worth **1 point** can be completed in **thirty minutes** or less
 
+- Let's skip 2 and go straight to 3.
+
 - An Issue worth **3 points** can be completed in **two hours** or less (non-linear, remember?)
 
 - **5 points** is **1 day's decent effort**. If you can sit down and start, get lunch, come back, get coffee, come back, and finish, it's 5 points.
