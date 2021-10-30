@@ -50,21 +50,31 @@ We should focus only on the above goals. Everything else is beyond the scope of 
 ###### Target architecture of Demo 2.
 
 # Timeline
-![Timeline](res/demo2/timeline-2.png)
+See our [timeline page].
 
 # Checkpoints
 These are major steps along our path to the completion of Demo 2. Checkpoints are *not necessarily ordered*, so any checkpoint can be completed before another one. The checkpoints are:
 
-**A:** Voltron can localize itself along the entire course
+**A:** Navigator can localize itself along the entire course
 
-**B:** Voltron can generate a correct, sensible path along the entire course (accoutning for position, not speed, so only steering is accounted for)
+**B:** Navigator can generate a correct, sensible path along the entire course (accounting for position, not speed, so only steering is accounted for)
 
-**C:** Voltron can steer itself along the entire course (essentially Demo 1 on a new course)
+**C:** Navigator can steer itself along the entire course (essentially Demo 1 on a new course)
 
-**D:**  Voltron can generate sensible throttle and brake commands, which are then followed by a human driver
+**D:**  Navigator can generate sensible throttle and brake commands, which are then followed by a human driver
 
 **E:** Throttle and brake linear actuators can receive manual commands, so that the peddles can be teleoperated via a keyboard
 
-**F:** Voltron can control the throttle and brake autonomously, though not correctly
+**F:** Navigator can control the throttle and brake autonomously, though not correctly
+- *Should drive autonomously through at least 80% of the course, by distance.*
 
 **G:** Voltron can control the throttle and brake along the entire course
+
+**H:** Hail Bopp can drive through 100% of the course, safely and smoothly, 3 times consecutively
+
+---
+
+### Change log
+10/30: Add Checkpoint H, link to timeline. WSH.
+
+[timeline page]: <Demo-2-Timeline>
