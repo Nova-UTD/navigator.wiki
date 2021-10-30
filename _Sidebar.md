@@ -8,8 +8,7 @@
 
 [**🔰 Demo 1: First Drive**](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
 
-**Demo 2: Grand Tour**
-   - [Overview](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
+[**Demo 2: Grand Tour overview**](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
    - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2:-Visualize-key-observations)
    - Mapping
