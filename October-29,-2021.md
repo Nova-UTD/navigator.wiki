@@ -65,5 +65,8 @@ Phu has been working on some sweet logo concepts for us. The general consensus w
 
 ![Phu's logo concepts](res/21-10-29-logo-concepts.png)
 
+## Tasks
+Your tasks are visible in the ZenHub board. Remember: Tasks assigned to you in the "Current Sprint" column should be ***finished by November 19***, 3 weeks from now.
+
 ## Conclusion
 Thank you all for your work. Beginnings can be scary, but with teammates like ours, we cannot get lost.
