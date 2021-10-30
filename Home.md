@@ -1,6 +1,6 @@
 > Have you seen our website, [Nova-UTD.github.io](https://Nova-UTD.github.io)?
 
-This wiki holds information only useful to our team. If you're a member of the public, you might find our website more useful.
+This wiki holds information only useful to our team. If you're a member of the public, you might find [our website](https://Nova-UTD.github.io) more useful.
 
 Teammates! Add and edit pages as you please. You can either do so here in GitHub or by cloning our wiki like a normal Git repo: `git clone https://github.com/Nova-UTD/navigator.wiki.git`.
 
