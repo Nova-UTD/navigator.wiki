@@ -46,7 +46,7 @@ We should focus only on the above goals. Everything else is beyond the scope of 
 
 *Possible layout of Demo 2 map area ("Grand Tour"), with loop split into eight colored sections. Car will move clockwise along the red route.*
 
-![Architecture](https://github.com/Voltron-UTD/meta/wiki/res/demo2/architecture.png)
+![Architecture](https://github.com/Voltron-UTD/navigator/wiki/res/demo2/architecture.png)
 ###### Target architecture of Demo 2.
 
 # Timeline

@@ -3,7 +3,7 @@ Sometimes it's nice to reset the entire Jetson. It allows us to update to the la
 ## Steps
 
 ### Initial flash
-1. a. If the Jetson is installed on the Orbitty Carrier board (inside that small black metal box), we'll need to follow a special flashing process. Follow all steps [outlined here](https://connecttech.com/resource-center/kdb373/), then head back here.
+1. a. If the Jetson is installed on the Orbitty Carrier board (inside that small black navigatorl box), we'll need to follow a special flashing process. Follow all steps [outlined here](https://connecttech.com/resource-center/kdb373/), then head back here.
 
    b. If the Jetson is simply installed on the developer kit board (a square black PCB about 8"x8"), then follow steps 1-8 from above, step 11, then execute `./flash.sh jetson-tx2-devkit mmcblk0p1`
 

@@ -158,7 +158,7 @@ On occasion, the PR Director will ask you to write a simple blog post to explain
 Posts are generated automatically using Jekyll from Markdown files. These files have a special header at the top called the "front matter." Refer to existing posts for examples. Creating a new post is as simple as adding one of these Markdown files to our [posts folder](https://github.com/Voltron-UTD/Voltron-UTD.github.io/tree/master/_posts).
 
 ### Wiki pages
-Topics that both apply to more than one package and are irrelevant to the general public can be added to our [team wiki](https://github.com/Voltron-UTD/meta/wiki). Every member has full access to this, so simply create or edit as many pages as you want.
+Topics that both apply to more than one package and are irrelevant to the general public can be added to our [team wiki](https://github.com/Voltron-UTD/navigator/wiki). Every member has full access to this, so simply create or edit as many pages as you want.
 
 
 

@@ -1,4 +1,4 @@
-[*⟵Past week*](https://github.com/Voltron-UTD/meta/wiki/October-15,-2021)
+[*⟵Past week*](https://github.com/Voltron-UTD/navigator/wiki/October-15,-2021)
 
 ---
 ![Outside meeting](res/21-10-22-meeting.jpg)
@@ -24,7 +24,7 @@ Goodbye, Voltron, we'll miss you!
 ## Design documents
 A design document outlines the target inputs, outputs, and behavior of a software program. Our intention is to have a design document for every component in the Nova Navigator.
 
-**Design docs are listed [here](https://github.com/Voltron-UTD/meta/wiki/Design-documents).**
+**Design docs are listed [here](https://github.com/Voltron-UTD/navigator/wiki/Design-documents).**
 
 
 
@@ -45,7 +45,7 @@ Everyone (or group) should have **about 3-10 Epics**. Think carefully about what
 ### Short-term tasks (Issues)
 "Issue" is GitHub lingo for "task." Issues should be completed within a single Sprint (3 weeks).
 
-Issues are more specific than Epics. Examples include "Point the AGX rootfs to the external SSD," or "Reformat dataset metadata to use JSON." Again, just examples, but you see what I mean.
+Issues are more specific than Epics. Examples include "Point the AGX rootfs to the external SSD," or "Reformat dataset navigatordata to use JSON." Again, just examples, but you see what I mean.
 
 Most, but not necessarily all, Issues should be grouped under an Epic. You don't need to consider all the Issues that go into an Epic (more Issues will certainly be discovered an added as our project matures), but you **should** consider the Issues that will be completed in our first Sprint (the next three weeks of work).
 
