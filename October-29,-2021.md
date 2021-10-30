@@ -14,6 +14,8 @@ By now, everyone should have access to our ZenHub board. You can either view it 
 
 There's a lot of stuff going on in the board! Don't be overwhelmed. Issues are sorted in columns. All the Issues that we're working on in the current Sprint are stored in the corresponding column.
 
+I've added the tasks that you sent me as best as I can, but please adjust as necessary. See "Tasks" below.
+
 As you work through your assigned Issues, move them into the "In Progress" and then "Under Review" columns.
 
 You can filter the visible Issues using the filter buttons at the top. For example, show only tasks assigned to you using the Assignees button.
@@ -68,7 +70,10 @@ Phu has been working on some sweet logo concepts for us. The general consensus w
 ![Phu's logo concepts](res/21-10-29-logo-concepts.png)
 
 ## Tasks
-Your tasks are visible in the ZenHub board. Remember: Tasks assigned to you in the "Current Sprint" column should be ***finished by November 19***, 3 weeks from now.
+1. I've added the tasks that you've sent me to ZenHub, but please **edit them** if I did not copy them over appropriately.
+2. Unless an Issue is really simple and clear, please **add details** to the Issue description, including a summary and success condition.
+
+Otherwise, your tasks are visible in the ZenHub board. Remember: Tasks assigned to you in the "Current Sprint" column should be ***finished by November 19***, 3 weeks from now.
 
 ## Conclusion
 Thank you all for your work. Beginnings can be scary, but with teammates like ours, we cannot get lost.
