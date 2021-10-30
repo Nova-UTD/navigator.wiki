@@ -7,7 +7,7 @@ This is an overview of creating a pointcloud map from scratch. We'll do it in th
 A brief video demo is [available here](https://utdallas.box.com/s/2caggg59hbtbqrvpxl83wozie2cq5dly).
 
 # Requirements
-- Latest [VDE](https://github.com/Voltron-UTD/vde) (1.0.2 is used here)
+- Latest [VDE](https://github.com/Nova-UTD/vde) (1.0.2 is used here)
 - [SVL](https://svlsimulator.com), installed on the host outside of VDE
     - Don't forget that you'll need a free account with them
 - The [SVL Bridge](https://github.com/lgsvl/ros2-lgsvl-bridge)

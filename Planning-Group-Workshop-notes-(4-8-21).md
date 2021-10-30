@@ -10,7 +10,7 @@ For our demonstration today, you'll also want to download [this ROS bag](https:/
 ## Installing VDE
 1. Create a folder in a convenient place on your system. This is where we'll store our VDE container files.
 2. Open your system's command line. On Windows, you can navigate to your new folder in the File Explorer, then click `File -> Open Windows PowerShell -> Open Windows PowerShell`. This will open your command line within the folder.
-3. Once your command line is in the new folder, type `git clone https://github.com/Voltron-UTD/vde.git`. This will (basically) download VDE.
+3. Once your command line is in the new folder, type `git clone https://github.com/Nova-UTD/vde.git`. This will (basically) download VDE.
 4. Move into the new VDE folder using `cd vde`.
 5. Finally, run the startup script.
    - On Windows, type `.\start.bat` (while in the VDE folder). You can also double-click "start.bat" in your File Explorer instead.
@@ -22,7 +22,7 @@ On first run of the startup script, Docker will download some more files for you
 In ROS lingo, a "workspace" is simply a folder on your system where your code is built and stored. Workspaces follow a specific structure. All ROS packages, including Autoware.Auto, are stored in workspaces. A workspace can store multiple packages, and a package can store multiple executables ("nodes").
 
 Let's set up our own workspace for Voltron. Luckily, we have scripts to do this for us.
-1. *Within VDE* (Did you run the startup script? Your terminal will say `docker@vde:~$`), run `git clone https://github.com/Voltron-UTD/luna_ws.git`.
+1. *Within VDE* (Did you run the startup script? Your terminal will say `docker@vde:~$`), run `git clone https://github.com/Nova-UTD/luna_ws.git`.
 2. Run `cd luna_ws` to enter the new folder, then run `python3 init.py` to start the convenience script.
 3. A warning will explain that any existing files in the folder will be cleared. We just created this folder, so there's nothing to clear. Type `y` then press enter.
 
@@ -50,7 +50,7 @@ The folder link is useful for, say, working on code in an IDE on your host PC. L
 ### Writing the node, "lidar_printer"
 1. Open the workspace folder in your favorite IDE/text editor. On Windows, this folder is `C:\Users\[Your Username]\vdehome\luna_ws`.
 2. Open `./src/lidar_printer.cpp` in the editor.
-3. We can go over this code together, but at the end of the day, lidar_printer.cpp needs to look like [this](https://github.com/Voltron-UTD/tutorial/blob/main/src/lidar_printer.cpp). Be sure to save it.
+3. We can go over this code together, but at the end of the day, lidar_printer.cpp needs to look like [this](https://github.com/Nova-UTD/tutorial/blob/main/src/lidar_printer.cpp). Be sure to save it.
 4. In your VDE terminal, navigate to your workspace folder (`cd ~/luna_ws`).
 5. Build the code we just wrote by running `colcon build`.
 6. Source *`luna_ws`* by running `source install/setup.bash` in your workspace's root.
@@ -68,7 +68,7 @@ The node should throw an exception: `Field x does not exist`. The node is compla
    - `-l` means "run on a loop"
 
 ### Adding a launch file
-1. In your text editor, create a new folder within `luna_ws/src/voltron_tutorial` called `launch`, create a new file called `lidar_printer.launch.py` and paste [this](https://github.com/Voltron-UTD/tutorial/blob/main/launch/lidar_printer.launch.py) into it.
+1. In your text editor, create a new folder within `luna_ws/src/voltron_tutorial` called `launch`, create a new file called `lidar_printer.launch.py` and paste [this](https://github.com/Nova-UTD/tutorial/blob/main/launch/lidar_printer.launch.py) into it.
 2. Add 
 ```
 install(DIRECTORY

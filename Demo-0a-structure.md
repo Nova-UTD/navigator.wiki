@@ -6,7 +6,7 @@
 
 The *Global Planner* (`lanelet2_global_planner_node`) can't read minds-- tell it where you want to go by publishing a `geometry_msgs/PoseStamped` message to `/planning/goal_pose`.
 
-See [Demo 0 usage](https://github.com/Voltron-UTD/demo_0/blob/main/0v1_steps.md#using) for details.
+See [Demo 0 usage](https://github.com/Nova-UTD/demo_0/blob/main/0v1_steps.md#using) for details.
 
 ## Global Planner
 

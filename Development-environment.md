@@ -22,7 +22,7 @@ version: "3.9"
 services:
         base:
                 build: ./build
-                image: ghcr.github.io/voltron-utd/vde-base
+                image: ghcr.github.io/Nova-UTD/vde-base
                 command: tail -F /dev/null #keep the base running
                 hostname: basecontainer # self-explanatory
                 volumes:
@@ -46,7 +46,7 @@ Notice that we define three services: `base`, `autoware`, and `ros`.
 - `ros` pulls the official ROS2 Foxy image from Docker Hub, which is Docker's official repository for Docker images. Since it's coming from the official source, we just need to put `ros:foxy`.
 - `base` is our entrypoint. You can think of it of our virtual machine that we log into (although it's a bit different). All of the other containers plug into this one. 
   - **`build`**: This is where the Dockerfile for our base container is stored. To be honest, I'm not sure how this works since we're specifying a remote image. I needed this for creating the base image, and I think we'll need it to edit the image later on.
-  - **`image`**: We pull it from our GitHub organization's container registry, which is accessed through `ghcr.io/voltron-utd/`. While anyone can pull the container, you'll need to create a Personal Access Token to push new versions. Learn more [here](https://docs.github.com/en/packages/guides/pushing-and-pulling-docker-images#authenticating-to-github-container-registry). Note that the token is already added to the Jetson, so no login is necessary when working from there.
+  - **`image`**: We pull it from our GitHub organization's container registry, which is accessed through `ghcr.io/Nova-UTD/`. While anyone can pull the container, you'll need to create a Personal Access Token to push new versions. Learn more [here](https://docs.github.com/en/packages/guides/pushing-and-pulling-docker-images#authenticating-to-github-container-registry). Note that the token is already added to the Jetson, so no login is necessary when working from there.
   - **`command`**: We run a command that keeps our base container open. Without this the container would immediately close, since we don't assign it any tasks to work on.
   - **`hostname`**: This is the hostname of our base container. Without it, the hostname is a random mess (I think it's the container ID).
   - **`volumes`**: Here we "mount" the volumes from `ros` and `autoware`. We choose to mount them to the customary /opt, but it could be anywhere.

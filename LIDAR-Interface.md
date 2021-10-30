@@ -1,4 +1,4 @@
-Check out https://github.com/Voltron-UTD/LidarInterface/ for an explanation of the current lidar systems! An explanation of the software system lives over there. This page will be devoted to some of the more Voltron-specific stuff.
+Check out https://github.com/Nova-UTD/LidarInterface/ for an explanation of the current lidar systems! An explanation of the software system lives over there. This page will be devoted to some of the more Voltron-specific stuff.
 
 ## Current Configuration status:
 

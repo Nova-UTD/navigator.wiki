@@ -1,5 +1,5 @@
 ## Introduction
-Voltron and the Autoware project both use a simulator called [SVL](https://www.svlsimulator.com/) (formerly LGSVL). However, we use the SVL simulator in a slightly different way than Autoware, so take their documentation with a grain of salt. ([Why?](https://github.com/Voltron-UTD/navigator/wiki/Simulator-installation-and-usage#why-we-break-with-autoware))
+Voltron and the Autoware project both use a simulator called [SVL](https://www.svlsimulator.com/) (formerly LGSVL). However, we use the SVL simulator in a slightly different way than Autoware, so take their documentation with a grain of salt. ([Why?](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage#why-we-break-with-autoware))
 
 If set up properly, SVL can perform realistic simulations that we can use to test and refine our algorithms. However, it also takes a lot of power to run. Consequently, developers can access SVL through our own development server.
 

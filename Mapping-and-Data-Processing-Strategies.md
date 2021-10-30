@@ -1,4 +1,4 @@
-[Tasks](https://github.com/Voltron-UTD/navigator/wiki/Operation-area-expansion)
+[Tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
 
 From a high level, the mapping team will need to
 1) Create high-definition maps of the driving area

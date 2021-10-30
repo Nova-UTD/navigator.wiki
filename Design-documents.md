@@ -17,5 +17,5 @@ Mapping
 
 [Web dashboard](https://github.com/Nova-UTD/navigator/wiki/Visualization-and-Interfacing-Documentation)
 
-![Architecture](https://github.com/Voltron-UTD/navigator/wiki/res/demo2/architecture.png)
+![Architecture](https://github.com/Nova-UTD/navigator/wiki/res/demo2/architecture.png)
 ###### Figure 2: Target architecture of Demo 2.

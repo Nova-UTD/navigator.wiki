@@ -28,7 +28,7 @@ We accomplish this using a standard communication framework called the Robot Ope
 
 Example: Our raw Lidar data is filtered using a node called `point_cloud_filter_transform_node_exe` (it's a mouthful). This node subscribes to our raw Lidar stream on the topic `lidar_front/points_raw`, which publishes 3D data as a [PointCloud2](http://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/PointCloud2.html) message. It then publishes the filtered data on `lidar_front/points_filtered`, again as a PointCloud2 message. Each topic and node can have multiple publishers and subscribers.
 
-In order to easily launch all of the nodes we need, we write a special file called a "launch" file. It's basically a script that configures and runs all of the nodes that we need. For example, [this launch file](https://github.com/Voltron-UTD/vde/blob/main/main.launch.py) runs all of the nodes that we need for autonomous steering.
+In order to easily launch all of the nodes we need, we write a special file called a "launch" file. It's basically a script that configures and runs all of the nodes that we need. For example, [this launch file](https://github.com/Nova-UTD/vde/blob/main/main.launch.py) runs all of the nodes that we need for autonomous steering.
 
 Finally, ROS also includes a number of useful GUI and command-line tools, including:
 - Rviz2, which visualizes our sensor and decision messages. `$ rviz2`
@@ -98,14 +98,14 @@ Our car also has a:
 (I'm sure I'm missing something...)
 
 ### Electrical diagram
-A simplified wiring diagram of the car is available at https://voltron-utd.github.io/static/electrical.html.
+A simplified wiring diagram of the car is available at https://Nova-UTD.github.io/static/electrical.html.
 
 ## General (boring) tools we use
 We use **Teams** for chats, calls, and announcements.
 
 We use **GitHub** for code storage and version control.
 
-We use **GitHub Pages** to host general information for the public, including blog posts, contact information, and videos. The website can be easily edited by members [here](https://github.com/Voltron-UTD/Voltron-UTD.github.io).
+We use **GitHub Pages** to host general information for the public, including blog posts, contact information, and videos. The website can be easily edited by members [here](https://github.com/Nova-UTD/Nova-UTD.github.io).
 
 We use **Jira** for project management-- basically a souped-up to-do list. Tracks our progress, current tasks, and backlog.
 
@@ -155,10 +155,10 @@ Each ROS package should contain a completed `package.xml`, along with a `README.
 ### External posts
 On occasion, the PR Director will ask you to write a simple blog post to explain what you're working on. This could mean a general explanation of state machines, your approach to stop sign detection, and so on. These posts can be as informal or technical as you like. Communicating your ideas to a general audience is a good habit.
 
-Posts are generated automatically using Jekyll from Markdown files. These files have a special header at the top called the "front matter." Refer to existing posts for examples. Creating a new post is as simple as adding one of these Markdown files to our [posts folder](https://github.com/Voltron-UTD/Voltron-UTD.github.io/tree/master/_posts).
+Posts are generated automatically using Jekyll from Markdown files. These files have a special header at the top called the "front matter." Refer to existing posts for examples. Creating a new post is as simple as adding one of these Markdown files to our [posts folder](https://github.com/Nova-UTD/Nova-UTD.github.io/tree/master/_posts).
 
 ### Wiki pages
-Topics that both apply to more than one package and are irrelevant to the general public can be added to our [team wiki](https://github.com/Voltron-UTD/navigator/wiki). Every member has full access to this, so simply create or edit as many pages as you want.
+Topics that both apply to more than one package and are irrelevant to the general public can be added to our [team wiki](https://github.com/Nova-UTD/navigator/wiki). Every member has full access to this, so simply create or edit as many pages as you want.
 
 
 

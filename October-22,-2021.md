@@ -1,4 +1,4 @@
-[*⟵Past week*](https://github.com/Voltron-UTD/navigator/wiki/October-15,-2021)
+[*⟵Past week*](https://github.com/Nova-UTD/navigator/wiki/October-15,-2021)
 
 ---
 ![Outside meeting](res/21-10-22-meeting.jpg)
@@ -24,7 +24,7 @@ Goodbye, Voltron, we'll miss you!
 ## Design documents
 A design document outlines the target inputs, outputs, and behavior of a software program. Our intention is to have a design document for every component in the Nova Navigator.
 
-**Design docs are listed [here](https://github.com/Voltron-UTD/navigator/wiki/Design-documents).**
+**Design docs are listed [here](https://github.com/Nova-UTD/navigator/wiki/Design-documents).**
 
 
 
