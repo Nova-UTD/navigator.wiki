@@ -48,7 +48,7 @@ Points will be assigned to Issue in the Sprint using "planning poker," where par
 
 If you're in the BPC or Perception group, each person in your group will participate in poker for those relevant Issues. I will also join.
 
-If you're working individually, you, me, and Justin will play poker with your Issue.
+If you're working individually, you, me, and (maybe) Justin will play poker with your Issue.
 
 We're going to try this out and see how it goes. Sound like fun?
 
