@@ -6,7 +6,6 @@
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
 - [Code Standards and Guidelines](https://github.com/Nova-UTD/navigator/wiki/Code-Standards-and-Guidelines)
 
-[**🔰 Demo 1: First Drive**](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
 
 [**📯 Demo 2: Grand Tour overview**](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
@@ -45,3 +44,5 @@
 
 **Design Documents**
 * [Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
+
+[**🔰 Demo 1: First Drive**](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
