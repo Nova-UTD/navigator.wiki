@@ -6,7 +6,7 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
 - A Kinematic model is suitable for smooth turns & slower speeds
 - To keep track of the current state based on the previous state & current control inputs
 - Autoware already adopted the bicycle kinematic model, as it offers a nice balance of simplicity & accuracy
-- Calculates sate transitions as a funciton of time
+- Calculates state transitions as a funciton of time
 - Derive velocity vector components using trig
 
 * Define physical limitations for:
