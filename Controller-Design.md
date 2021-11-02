@@ -5,7 +5,7 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
 
 - A Kinematic model is suitable for smooth turns & slower speeds
 - To keep track of the current state based on the previous state & current control inputs
-- Autoware already adopted the bycicle kinematic model, as it offers a nice balance of simplicity & accuracy
+- Autoware already adopted the bicycle kinematic model, as it offers a nice balance of simplicity & accuracy
 - Calculates sate transitions as a funciton of time
 - Derive velocity vector components using trig
 
@@ -20,14 +20,14 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
 
 ### Longitudinal component:
 - Controlled variables: throttle & brake inputs.
-- Governs the velocity, accelration, jerk, & higher derivatives
+- Governs the velocity, acceleration, jerk, & higher derivatives
 - Use a PID controller for now (typically the primary choice)
 
 <br>
 
 ### Lateral component:
 - Controlled variable: steering input
-- Govers the steering angle & heading (yaw)
+- Governs the steering angle & heading (yaw)
 
 <br>
 
@@ -38,47 +38,7 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
 <br>
 <br>
 
-## Narrowed Controllers
-
-<br>
-
-
-| Comparison Metric       | PID Control               | Geometric (Stanley) Control | Model Predictive Control |
-|-------------------------|---------------------------|-----------------------------|--------------------------|
-| Principle of Operation  | Error Driven (Corrective) | Model Based (Corrective)    | Model Based (Optimal)    |
-| Tracking                | Good                      | Very Good                   | Excellent                |
-| Robustness              | Very Good                 | Very Good                   | Excellent                |
-| Stability               | Very Good                 | Very Good                   | Excellent                |
-| Reliability             | Very High                 | Very High                   | Extremely high           |
-| Technical Complexity    | Low                       | Low                         | Very high                |
-| Computational Overhead  | Low                       | Low                         | Very High                |
-| Constraint Satisfaction | Good                      | Good                        | Excellent                |
-| Technical Maturity      | Very High                 | High                        | Moderate                 |
-
-<br>
-<br>
-
-### Proportional Integral Derivative (PID)
-- Most commonly used for longitudinal controlling
-- Simplest to implement
-
-<br>
-
-### Stanley Controller for the Lateral Component
-- Kinematic geometric controller
-- Heading (yaw) error correction
-- Cross-Track error correction
-   - Ideally avoids larger lateral accelerations (may need to be dampened)
-   - The initial error can be high, if the physical vehicle is off to the side away from the waypoints. This cause the vehicle to act erratically at first
-- Observers/Clips the steering actuating limits
-- Trajectory tracking accuracy --- because it is geometric, it disregards actual system dynamics (e.g. torque). Near-perfect accuracy.
-- Great for lateral control under normal driving conditions
-
-*Note: PID was used for the longitudinal component when yielding these results*
-
-<br>
-
-### Model Predictive Control (MPD)
+### Model Predictive Control (MPC)
 - Best for both normal & rigorous driving conditions
 - Can handle multi-input multi-output (can handle both longitudinal & lateral control)
 - Constraints can be used for both safety & physical limitations
@@ -94,13 +54,13 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
    - If too high, wasteful effort
 - Control Horizon
    - The number of time steps that are *computed by the optimizer*
-   - If too short, the optimzer may not return the best possible actions
+   - If too short, the optimizer may not return the best possible actions
    - If too long, wasteful effort (only the first couple control actions have a huge impact on the predicted states)
 - Weights
    - For prioritizing goals
    - MPC tries to do everything simultaneously, but goals can compete with each other
    - Ex: You can assign higher weight to pose tracking rather than velocity tracking (less important)
-- Cost functions can be implemented for both lingitudinal & lateral control. Can penalize.
+- Cost functions can be implemented for both longitudinal & lateral control. Can penalize.
 - Optimization chooses the optimal set of control inputs corresponding to the predicted trajectory with lowest cost (while still considering current state, reference state, & constraints). Developer's choice how to implement.
 
 <br>
@@ -126,3 +86,16 @@ Sends commands to the steering, braking, & throttling actuators. Translates the 
     - Steering angle commands
 
 *Note: More inputs & processing nodes will vary on the selected controller & motion model*
+
+## Links
+[Control strategies for autonomous vehicles](https://arxiv.org/abs/2011.08729#)
+
+[Parameter adaptive steering control for autonomous vehicles](https://ieeexplore.ieee.org/abstract/document/6957892)
+
+[MPC-based path tracking with PID speed control for autonomous vehicles](https://www.researchgate.net/publication/343428104_MPC-based_path_tracking_with_PID_speed_control_for_autonomous_vehicles)
+
+[Mathworks: Understanding MPC](https://www.mathworks.com/videos/series/understanding-model-predictive-control.html)
+
+[Mathworks: Three Ways to Speed Up MPC](https://www.mathworks.com/content/dam/mathworks/white-paper/3-ways-to-speed-up-model-predictive-controllers.pdf)
+
+[Mathworks: Developing Longitudinal Controls for a Self-Driving Taxi](https://www.mathworks.com/company/newsletters/articles/developing-longitudinal-controls-for-a-self-driving-taxi.html)
