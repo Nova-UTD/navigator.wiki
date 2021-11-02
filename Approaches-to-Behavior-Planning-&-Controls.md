@@ -1,3 +1,21 @@
+[Control strategies for autonomous vehicles](https://arxiv.org/abs/2011.08729#)
+
+Suitable controllers have been narrowed down to the following:
+
+| Comparison Metric       | PID Control               | Geometric (Stanley) Control | Model Predictive Control |
+|-------------------------|---------------------------|-----------------------------|--------------------------|
+| Principle of Operation  | Error Driven (Corrective) | Model Based (Corrective)    | Model Based (Optimal)    |
+| Tracking                | Good                      | Very Good                   | Excellent                |
+| Robustness              | Very Good                 | Very Good                   | Excellent                |
+| Stability               | Very Good                 | Very Good                   | Excellent                |
+| Reliability             | Very High                 | Very High                   | Extremely high           |
+| Technical Complexity    | Low                       | Low                         | Very high                |
+| Computational Overhead  | Low                       | Low                         | Very High                |
+| Constraint Satisfaction | Good                      | Good                        | Excellent                |
+| Technical Maturity      | Very High                 | High                        | Moderate                 |
+
+
+***
 [Parameter adaptive steering control for autonomous vehicles](https://ieeexplore.ieee.org/abstract/document/6957892)
 * Steering controller consists of two controllers:
 
