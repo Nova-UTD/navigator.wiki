@@ -100,3 +100,32 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 Congratulations! If you have followed these steps without any problems, we are somehow still not finished. Hooray!
 If you have not fallen asleep by now, we are finally reaching the best part of this tutorial. This section will need to be followed **_every_** time that you plan on creating a simulation instance. (So pay attention!)
 
+1. If you a have followed the above steps, disregard this step. Otherwise, it would be best practice now to close all instances of Terminal, SVL, or your web browser. 
+
+2.  Open a terminal instance and run:
+```
+rviz2
+```
+
+This, as I am sure will come as a surprise, opens Rviz. (Wow!)
+
+3.  At this point, select `"File"` followed by `"Open Config"` Select `"default.rviz"` from the share folder. It is recommended that you have your own copy of this as well. 
+
+4.  Rviz will occupy it's own terminal pane, so open another one and issue this command to source the bridge workspace:
+```
+source /opt/ros/foxy/setup.bash
+```
+
+5.  To start the LGSVL Bridge, run:
+```
+lgsvl_bridge
+```
+
+6.  Create yet ANOTHER terminal instance to source our stack by using:
+```
+cd navigator (or wherever you cloned the stack, it should really be in your home directory.)
+source install/setup.bash
+```
+
+
+
