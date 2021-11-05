@@ -76,3 +76,27 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 3. If you have not created an SVL account yet, the window that has now appeared will prompt you to do so. SVL unfortunately will not affiliate you with the rest of the Nova team, so resource sharing is not implemented. This tutorial will be updated if that is ever added to SVL. 
 
 4. It is **_Highly_** recommended that you add "svl" and your "navigator" (or whatever you named the stack when you cloned it) to then sidebar of your file explorer. You will thank yourself for it later.
+
+### Creating Vehicles
+
+5. When you are finished setting up an account with SVL, navigate to the vehicles pane under "Library." (If it is empty install one or more from the store.) Click into whichever vehicle you would like (repeat steps 5 - 6 for all of your vehicles) and click the transmission icon on the right of the "sensor configurations" label. 
+
+6. Choose "Add new configuration", name it whatever (I chose NovaSim) and select ROS2 Bridge. Select "Upload Sensor Configuration on the "Configuratior" tab and upload "Nova Sim.json" found in the share folder. This file will be update as the Virtualization Engineer adds more hardware to the vehicle. You can also upload your own. From here choose save.
+
+### Creating Simulations
+
+7.  Navigate to the "Simulations" panel on the far left and select "Add New." Name your simulation and set cluster to test. Leave all other values default. If you need to change something here, it would be for a really esoteric reason that only you would be able to make sense of. 
+
+8.  Under "Test Case", Runtime template should be set to "Random Traffic" unless you had a reason similar to the former. You will know if you need to change these values. Choose Borregas as the map for now, and whichever vehicle you would like as long as you have set up the configuration for it. Of course, leave all other values default. Choose "Nova Sim" as the configuration (Or something else if you named it something different than what the .json file is titled.)
+
+9.  Autopilot should be set to "Autoware.auto" and leave the "Bridge Connection" value the same. (This is subject to change, tutorial will be updated if this occurs.)
+
+
+***
+
+
+## Starting the Simulation:
+
+Congratulations! If you have followed these steps without any problems, we are somehow still not finished. Hooray!
+If you have not fallen asleep by now, we are finally reaching the best part of this tutorial. This section will need to be followed **_every_** time that you plan on creating a simulation instance. (So pay attention!)
+
