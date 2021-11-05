@@ -34,8 +34,8 @@ source /opt/ros/foxy/setup.bash
 and 
 
 ```
-sudo apt update
-sudo apt install ros-$foxy-lgsvl-bridge
+apt update
+apt install ros-$foxy-lgsvl-bridge
 ```
 
 This will source your workspace and install the bridge as well.
