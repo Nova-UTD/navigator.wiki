@@ -4,6 +4,8 @@
 
 **As many have be unable to get SVL or a simulation instance going yet, I have written a short tutorial on how to do so. Please contact the virtualization engineer if you run into any issues following these instructions.**
 
+**_Please read this article in it's entirety before starting. Do not enact these instructions during your first read-through or you will have to restart. Trust me, I am saving you from yourself._**
+
 
 ***
 
@@ -91,6 +93,8 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 
 9.  Autopilot should be set to "Autoware.auto" and leave the "Bridge Connection" value the same. (This is subject to change, tutorial will be updated if this occurs.)
 
+10.  Launch the simulation you created and **Take note/Memorize where the car is on the intersection! This will be important for our 2D Pose Estimate later**
+
 
 ***
 
@@ -126,6 +130,22 @@ lgsvl_bridge
 cd navigator (or wherever you cloned the stack, it should really be in your home directory.)
 source install/setup.bash
 ```
+7.  To launch the stack, issue:
+```
+ros2 launch main.launch.py
+```
+
+8.  Navigate _back_ to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over.
+In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the intersection. (You will not know this unless you have looked at the SVL sim you built earlier to gauge where on the intersection the car will be).
+
+To recap, because this is entirely too much:
+
+Step 1 - Launch Rviz and load a config file
+Step 2 - Launch the Bridge
+Step 3 - Launch the stack
+Step 4 - Draw Estimate
+Step 5 - Draw Goal Pose
+Step 6 - Profit???
 
 
 
