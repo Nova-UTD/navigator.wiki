@@ -135,17 +135,29 @@ source install/setup.bash
 ros2 launch main.launch.py
 ```
 
-8.  Navigate _back_ to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over.
+8.  Start SVL using the executable from the share folder (/share/svl), choose a simulation, and select "Run Simulation." Do not hit the play button a the bottom yet.
+
+9.  Navigate _back_ to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over.
 In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the intersection. (You will not know this unless you have looked at the SVL sim you built earlier to gauge where on the intersection the car will be).
+
+10.  Draw the "2D Goal Pose" in the same way you drew the estimate, somewhere else on the map. This is where you would like the car to stop.
+
 
 To recap, because this is entirely too much:
 
-Step 1 - Launch Rviz and load a config file
-Step 2 - Launch the Bridge
-Step 3 - Launch the stack
-Step 4 - Draw Estimate
-Step 5 - Draw Goal Pose
-Step 6 - Profit???
+* Step 1 - Launch Rviz and load a config file
+* Step 2 - Launch the Bridge
+* Step 3 - Launch the stack
+* Step 4 - Draw Estimate
+* Step 5 - Draw Goal Pose
+* Step 6 - Start Sim
+* Step 7 - ?????????
+* Step 8 - Profit???
+
+11.  The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the SVL Simualtion screen and giving the car a little gas with the up-arrow key.
+
+
+
 
 
 
