@@ -71,6 +71,8 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 
 ## Creating and Using a Simulation in SVL
 
+### Launching SVL
+
 1.  First, SVL is known to break sometimes. In the event that when opening the executable, SVL crashes, please let the Virtualization Engineer know.
 
 2. SVL can be started by navigating to the installation in `/home/share/svl` and either executing `simulator` with the console or by double clicking.
