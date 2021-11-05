@@ -154,7 +154,7 @@ To recap, because this is entirely too much:
 * Step 5 - Draw Goal Pose
 * Step 6 - Start Sim
 * Step 7 - ?????????
-* Step 8 - Profit???
+* Step 8 - Profit
 
 11.  The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the SVL Simulation screen and giving the car a little gas with the up-arrow key. Watch how the car moves in RViz as well as in SVL.
 
