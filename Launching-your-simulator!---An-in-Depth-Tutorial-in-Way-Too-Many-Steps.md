@@ -15,12 +15,12 @@
 1. Clone Navigator to your home directory or wherever will be most continent for you. There is an instance of our stack in the share folder but I would not recommend using that one _for now_ as it is outdated.
 2. Install Colcon if it has already been installed by using: 
 ```
-sudo apt update
-sudo apt install python3-colcon-common-extensions
+apt update
+apt install python3-colcon-common-extensions
 ```
  3. Boost should also already be installed but double check with:
 ```
-sudo apt install libboost-all-dev
+apt install libboost-all-dev
 ```
 
 From here we want to install and build the LGSVL bridge
