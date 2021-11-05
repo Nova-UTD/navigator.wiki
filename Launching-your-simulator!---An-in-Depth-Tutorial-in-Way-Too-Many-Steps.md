@@ -154,10 +154,14 @@ To recap, because this is entirely too much:
 * Step 7 - ?????????
 * Step 8 - Profit???
 
-11.  The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the SVL Simualtion screen and giving the car a little gas with the up-arrow key.
+11.  The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the SVL Simulation screen and giving the car a little gas with the up-arrow key. Watch how the car moves in RViz as well as in SVL.
 
 
+***
 
 
+# Conclusion:
 
+My final commentary for this tutorial are as follows:
 
+_Please someone for the love of god write a script for this._
