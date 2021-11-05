@@ -22,6 +22,7 @@
 **Simulation**
 - [Installation and usage](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage)
 - [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
+- [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial-in-Way-Too-Many-Steps)
 
 **Localization**
 - [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
