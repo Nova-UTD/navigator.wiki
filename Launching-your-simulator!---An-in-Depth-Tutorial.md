@@ -13,7 +13,7 @@
 ## Installing and Sourcing Your Workspace:
 
 1. Clone Navigator to your home directory or wherever will be most convenient for you. There is an instance of our stack in the share folder but I would not recommend using that one _for now_ as it is outdated.
-2. Install Colcon if it has already been installed by using: 
+2. Install Colcon if it hasn’t already been installed by using: 
 ```
 apt update
 apt install python3-colcon-common-extensions
