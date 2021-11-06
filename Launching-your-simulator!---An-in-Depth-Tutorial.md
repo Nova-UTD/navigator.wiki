@@ -89,7 +89,7 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 
 ### Creating Simulations
 
-7.  Navigate to the `Simulations` panel on the far left and select `Add New.` Name your simulation and set cluster to test. Leave all other values default. If you need to change something here, it would be for a really esoteric reason that only you would be able to make sense of. 
+7.  Navigate to the `Simulations` panel on the far left and select `Add New.` Name your simulation and set cluster to test. Leave all other values default.
 
 8.  Under `Test Case`, Runtime template should be set to `Random Traffic` unless you had a reason similar to the former. You will know if you need to change these values. Choose `Borregas Ave` as the map for now, and whichever vehicle you would like as long as you have set up the configuration for it. Of course, leave all other values default. Choose `Nova Sim` as the configuration (Or something else if you named it something different than what the .json file is titled.)
 
@@ -106,7 +106,7 @@ This is all that should be necessary for setting up the ROS2 Bridge for SVL. I r
 Congratulations! If you have followed these steps without any problems, we are somehow still not finished. Hooray!
 If you have not fallen asleep by now, we are finally reaching the best part of this tutorial. This section will need to be followed **_every_** time that you plan on creating a simulation instance. (So pay attention!)
 
-1. If you a have followed the above steps, disregard this step. Otherwise, it would be best practice now to close all instances of Terminal, SVL, or your web browser. 
+1. If you have not needed to follow the above steps, disregard this step. Otherwise, it would be best practice now to close all instances of Terminal, SVL, or your web browser. 
 
 2.  Open a terminal instance and run:
 ```
@@ -137,7 +137,7 @@ source install/setup.bash
 ros2 launch main.launch.py
 ```
 
-8.  Start SVL using the executable from the share folder (/share/svl), choose a simulation, and select "Run Simulation." Do not hit the play button a the bottom yet.
+8.  Start SVL using the executable from the share folder (/share/svl), choose a simulation, and select "Run Simulation." Do not hit the play button at the bottom yet.
 
 9.  Navigate _back_ to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over.
 In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the intersection. (You will not know this unless you have looked at the SVL sim you built earlier to gauge where on the intersection the car will be).
@@ -145,7 +145,7 @@ In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the 
 10.  Draw the "2D Goal Pose" in the same way you drew the estimate, somewhere else on the map. This is where you would like the car to stop.
 
 
-To recap, because this is entirely too much:
+To recap:
 
 * Step 1 - Launch Rviz and load a config file
 * Step 2 - Launch the Bridge
