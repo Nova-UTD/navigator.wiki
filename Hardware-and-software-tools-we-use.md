@@ -4,11 +4,11 @@ Our current system includes:
 	* This is the car (Golf cart? Let's call it a car. It has a license plate.)
 	* It's totally electric, with a battery bank in the rear "trunk". I believe it has a small secondary battery for when the car isn't switched on, but I'm not certain.
 	* [Specs](https://gem.polaris.com/en-us/e6/specs/)
-* Nvidia Jetson TX2
+* Nvidia Jetson AGX Xavier
 	* This is the car's embedded, on-board computer.
 	* It's meant for GPU-accelerated computing while also consuming little power and space. It's not nearly as powerful as a gaming PC, but the module itself is the size of a credit card, so what can you expect?
-	* The TX2 uses an external SSD as a boot drive, since the built-in memory is so small.
-	* [Specs](https://developer.nvidia.com/embedded/jetson-tx2)
+	* The AGX uses an external SSD as a boot drive, since the built-in memory is so small.
+	* [Specs](https://developer.nvidia.com/embedded/jetson-agx-xavier)
 * 2 Velodyne LIDAR pucks
 	* I believe these are literally the "Puck" model (formerly "VLP-16," but I'm not certain.
 	* One on front-right, one on rear-left
