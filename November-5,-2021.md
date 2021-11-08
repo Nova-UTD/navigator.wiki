@@ -13,6 +13,13 @@
 - Documentation is available online and in the CLI (`ros2 bag play -h`)
 - A **manifest** is available at `/home/share/bags/README.md`.
 
+## Open Lab
+After speaking with other members, it seems there's an interest in having a set time where people can come and work on their tasks in a team environment. 
+
+We will be holding "Open Lab" hours in our upstairs lab, ECSW 2.445, from 6:30-8:30pm on Mondays and Wednesdays, starting this Wednesday, 11/10. These times will likely be adjusted over time, we'll see how it goes. 
+
+This is a great way to have any questions answered or collaborate with your teammates. Hope to see you there!
+
 ## Member updates
 ### Quinn (Education and Outreach)
 - Quinn will work with other members to take their technical work and convert it into approachable, valuable lesson plans for a high school setting.
