@@ -11,7 +11,16 @@
 - Copy these bags to your home directory as needed
 - Run with `ros2 bag play [rosbag2...]/[rosbag2...db3]`
 - Documentation is available online and in the CLI (`ros2 bag play -h`)
-- A **manifest** is available at `/home/share/bags/README.md`.
+- A **manifest** is available at `/home/share/bags/README.md`. It looks something like this:
+
+| name                        | duration (s) | size (GB) | topics                     | comments |
+|-----------------------------|--------------|-----------|----------------------------|----------|
+| rosbag2_2021_10_09-13_42_10 | 139          | 0.68      | Fused Lidar                |          |
+| rosbag2_2021_11_07-23_45_57 | 95           | 6.6       | GPS, Raw Lidar, TF_S, ZED2 |          |
+| rosbag2_2021_11_08-00_01_29 | 54           | 2.9       | TF_S, ZED2                 |          |
+| rosbag2_2021_11_08-00_03_10 | 82           | 5.5       | TF_S, ZED2                 |          |
+| rosbag2_2021_11_08-00_04_38 | 61           | 3.4       | TF_S, ZED2                 |          |
+| rosbag2_2021_11_08-00_05_44 | 534          | 28.9      | TF_S, ZED2                 |          |
 
 ## Open Lab
 After speaking with other members, it seems there's an interest in having a set time where people can come and work on their tasks in a team environment. 
