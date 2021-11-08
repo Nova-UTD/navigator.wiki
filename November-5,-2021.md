@@ -55,11 +55,11 @@
 - Looking into precision modeling using Blender, which will make our model dimensionally accurate
 - Modelng ZED cameras
 
-![Model draft in progress](/res/21-11-05-Car-model-draft.png)
+![Model draft in progress](res/21-11-05-Car-model-draft.png)
 
 *Above: Car model draft in progress*
 
-![Logo revisions](/res/21-11-05-Logo-drafts.png)
+![Logo revisions](res/21-11-05-Logo-drafts.png)
 
 *Above: More logo concepts from Phu*
 

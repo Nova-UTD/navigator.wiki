@@ -5,6 +5,7 @@ This wiki holds information only useful to our team. If you're a member of the p
 Teammates! Add and edit pages as you please. You can either do so here in GitHub or by cloning our wiki like a normal Git repo: `git clone https://github.com/Nova-UTD/navigator.wiki.git`.
 
 # Recent updates
+- Added [Nov. 5 meeting notes](https://github.com/Nova-UTD/navigator/wiki/November-5,-2021)
 - Added [Oct. 29 meeting notes](https://github.com/Nova-UTD/navigator/wiki/October-29,-2021)
 - Updated [Demo 2 timeline](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Timeline) (Oct 30)
 - Added [Oct. 22 meeting notes](https://github.com/Nova-UTD/navigator/wiki/October-22,-2021)

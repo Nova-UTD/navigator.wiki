@@ -42,6 +42,7 @@
 - [October 15, 2021](https://github.com/Nova-UTD/navigator/wiki/October-15,-2021)
 - [October 22, 2021](https://github.com/Nova-UTD/navigator/wiki/October-22,-2021)
 - [October 29, 2021](https://github.com/Nova-UTD/navigator/wiki/October-29,-2021)
+- [November 5, 2021](https://github.com/Nova-UTD/navigator/wiki/November-5,-2021)
 
 **Design Documents**
 * [Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
