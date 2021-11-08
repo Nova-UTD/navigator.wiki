@@ -6,6 +6,13 @@
 - Everyone can update this document as needed
 - Move your Issues to the appropriate ZenHub columns and add details to your Issue as comments
 
+## Rosbags
+- New rosbags are available on the Quad at `/home/share/bags`
+- Copy these bags to your home directory as needed
+- Run with `ros2 bag play [rosbag2...]/[rosbag2...db3]`
+- Documentation is available online and in the CLI (`ros2 bag play -h`)
+- A **manifest** is available at `/home/share/bags/README.md`.
+
 ## Member updates
 ### Quinn (Education and Outreach)
 - Quinn will work with other members to take their technical work and convert it into approachable, valuable lesson plans for a high school setting.
