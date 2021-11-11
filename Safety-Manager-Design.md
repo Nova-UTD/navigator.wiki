@@ -50,14 +50,12 @@ These messages are defined in navigator/src/msg/voltron_msgs/srv/SafetyEvent.srv
 
 #### Assign Recovery Strategies
 
-Each node will need to implement a set of "recovery strategies" that will allow operation under a particular anomalous circumstance. Each node will have a "control topic", which it monitors for commands. The safety manager is responsible for sending these commands (and also for releasing the recovery mode when operation returns to normal). 
+Each node will need to implement a set of "recovery strategies" that will allow operation under a particular anomalous circumstance. Each node host a "control service", which allows the safety manager to dispatch commands (and also to release the node when operation returns to normal). 
 
 These messages will be defined in navigator/src/msg/voltron_msgs/srv/SafetyCommand.srv and will have the following properties:
 - Strategy - The id of the recovery strategy being assigned. 0 is reserved for normal operation, and 255 for graceful termination
 - Sequence number - used to keep order-sensitive messages in order
 - Additional data - a JSON string that contains additional helpful data about the event. This is for event-specific data. If a single field is common across multiple event types, consider adding it directly to the message itself. 
-
-This communication will be done using a service for reliability. 
 
 #### Trigger Alarm
 
