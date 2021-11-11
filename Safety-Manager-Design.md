@@ -35,36 +35,29 @@ If it is possible for a node to fail in such a way that the failure will not be 
 
 #### Monitor Safety Events
 
-This node is responsible for monitoring a "safety event" topic on which all nodes can raise alarms when things go wrong. Communication must be reliable here! (see the section on this later in the document)
+This node is responsible for hosting a "safety event" service through which all nodes can raise alarms when things go wrong. 
 
-Each safety event message will have the following properties
+These messages are defined in navigator/src/msg/voltron_msgs/srv/SafetyEvent.srv and will have the following properties:
 - Event id - used to easily look up the event type
 - Description - a human-readable message to accompany the event
-- Timestamp - when this message was sent
+- Sequence number - used to keep order-sensitive messages in order
 - Status - one of the following
   - Resolved - the event has been resolved
-  - Attempting local resolution - the node raising the event has resources at its disposal to resolve the event
+  - Working - the node raising the event has resources at its disposal to resolve the event
     - Example - the CAN bus has failed, but we are going to use the next 100ms to try restarting it at the OS level
   - Unresolved - the node can do no more on its own to resolve the event
-- Threat level - one of the following
-  - MINOR - If the event is not corrected, we can simply keep driving indefinitely, possibly with some limitations
-    - Example - Lost GPS signal (approximate position using odometry)
-    - Example - Lost odometry (increase GPS polling frequency, use lidars to approximate)
-  - MAJOR - If the event is not corrected, we cannot keep driving indefinitely, but we can pull off the road
-    - Example - Front camera has died (remember locations of objects to pull over)
-    - Example - Loss of a lidar (threatens localization, but not enough that we can't pull over)
-  - SEVERE - If the event is not corrected, we cannot continue
-    - Example - Loss of localization for more than a few seconds
-    - Example - EPAS is disconnected from the CAN bus
 - Additional Data - a JSON string that contains additional helpful data about the event. This is for event-specific data. If a single field is common across multiple event types, consider adding it directly to the message itself. 
-
-Theoretically, the threat level and description could be omitted entirely, but they allow the safety manager to display and take action for events that don't have explicit strategies yet. 
 
 #### Assign Recovery Strategies
 
 Each node will need to implement a set of "recovery strategies" that will allow operation under a particular anomalous circumstance. Each node will have a "control topic", which it monitors for commands. The safety manager is responsible for sending these commands (and also for releasing the recovery mode when operation returns to normal). 
 
-Communication on these control channels needs to be reliable (see the section on this later in the document)
+These messages will be defined in navigator/src/msg/voltron_msgs/srv/SafetyCommand.srv and will have the following properties:
+- Strategy - The id of the recovery strategy being assigned. 0 is reserved for normal operation, and 255 for graceful termination
+- Sequence number - used to keep order-sensitive messages in order
+- Additional data - a JSON string that contains additional helpful data about the event. This is for event-specific data. If a single field is common across multiple event types, consider adding it directly to the message itself. 
+
+This communication will be done using a service for reliability. 
 
 #### Trigger Alarm
 
@@ -81,12 +74,6 @@ The following are a few notes that may be useful for the implementation of this 
 #### Splitting
 
 This node has many responsibilities, and is something of a monolith. However, splitting it up into multiple nodes adds more points of failure (in their communication). So, this part of the code is probably best left as a single node. 
-
-#### Reliable Communication
-
-We should look into what guarantees ROS makes regarding delivery of messages. If there is no mechanism to ensure delivery of critical messages (in finite time and in the correct order), we may need to implement one ourselves. 
-
-One way of doing this is as follows. Each stream of reliable messages has a unique id (generated randomly at the time of sending) which is attached to every message. Additionally, each message has a sequence number and an "acknowledgement" channel name. On receiving such a message, the receiver should send an acknowledgement on the named channel indicating that all messages up to that sequence number have been received. This is modeled after the way TCP works, and while it can't guarantee that messages will arrive quickly, it can at least guarantee that every message will be resent until received, that no message will be received twice, and that the order of messages will be preserved. 
 
 #### Testing
 
