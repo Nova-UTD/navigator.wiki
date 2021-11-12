@@ -5,6 +5,7 @@
 - [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
 - [Code Standards and Guidelines](https://github.com/Nova-UTD/navigator/wiki/Code-Standards-and-Guidelines)
+- [Writing and Running Tests](https://github.com/Nova-UTD/navigator/wiki/Writing-and-Running-Tests)
 
 
 [**📯 Demo 2: Grand Tour overview**](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
