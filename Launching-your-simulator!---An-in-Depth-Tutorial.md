@@ -108,7 +108,7 @@ If you have not fallen asleep by now, we are finally reaching the best part of t
 
 1. If you have not needed to follow the above steps, disregard this step. Otherwise, it would be best practice now to close all instances of Terminal, SVL, or your web browser. 
 
-2.  Open a terminal instance and run:
+2.  Open a terminal instance and source setup. Then run:
 ```
 rviz2
 ```
