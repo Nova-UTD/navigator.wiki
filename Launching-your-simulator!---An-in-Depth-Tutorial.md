@@ -160,10 +160,3 @@ To recap:
 
 
 ***
-
-
-# Conclusion:
-
-My final commentary for this tutorial are as follows:
-
-_Please someone for the love of god write a script for this._
