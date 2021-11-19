@@ -10,7 +10,7 @@ The behavior and controls nodes are responsible for deciding how the car should 
 
   * This is the highest level of planning. Think of it on the level of Google Maps giving you directions while you’re driving
 
-* **[Behavior Planner](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner):** Based on the route, perception data, and costs (comfort and safety) of previous paths, make decisions of current behavior and use that decision to designate a goal pose (including velocity) at a certain horizon.
+* **[Behavior Planner](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview):** Based on the route, perception data, and costs (comfort and safety) of previous paths, make decisions of current behavior and use that decision to designate a goal pose (including velocity) at a certain horizon.
 
   * This is what causes the car to stop at stop signs, yield at intersections, yield to pedestrians at crosswalks, etc.
 
