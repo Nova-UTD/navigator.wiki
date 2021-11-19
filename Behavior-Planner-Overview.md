@@ -151,3 +151,9 @@ This is a sample outline of the expected base behaviors for Nova during Demo-2. 
 - Right Turn
 - Drive Straight
 
+**Links**
+https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9268341&tag=1
+https://github.com/A2Amir/Behavior-Planning-by-Finite-State-Machine
+https://www.researchgate.net/figure/Autonomous-Ground-Vehicle-Finite-State-Machine-for-High-Level-Decision-Making_fig4_324416578
+
+
