@@ -1,4 +1,4 @@
-[*⟵Past week*](https://github.com/Nova-UTD/navigator/wiki/October-29,-2021)
+[*⟵Past week*](https://github.com/Nova-UTD/navigator/wiki/October-29,-2021) | [*Future week⟶*](https://github.com/Nova-UTD/navigator/wiki/November-19,-2021)
 
 ---
 
