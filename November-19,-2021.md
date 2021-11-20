@@ -47,6 +47,7 @@ You can find a flier for this event [here](res/Craig_Robinson_flier.pdf).
 
 ### Logo results
 ![Logo choices, with labels](res/21-11-19-Logo-choices.png)
+
 Remember how you ranked your choices? This was used to calculate a [ranked choice vote](https://ballotpedia.org/Ranked-choice_voting_(RCV)). Using these results, **Logo "a" won**, with logo "d" in a close second. Ranked-choice accounts for simulated runoffs (since you've already provided your second and third choice).
 
 I've shared the results, along with feedback, with Phu. He may tweak logo "a" slightly per the feedback.
