@@ -72,15 +72,6 @@ And one year later, our team has tripled in size. We now have so many talented p
 
 It's a wonderful thing to be on a team with such motivated people as you, working toward the same future.
 
+![The evolution of our team](res/21-11-19-Team-evolution.png)
 
-![Just Will for a year](res/21-11-19-Just-Will.png)
-
-*Above: Just me for a year*
-
-![A team!](https://nova-utd.github.io/assets/res/2021-09-04-Group_photo.png)
-
-*Above: A team!*
-
-![Our team today](https://nova-utd.github.io/assets/res/2021-09-08-Group_photo.jpg)
-
-*Above: Nova today*
+*Above: The evolution of our team*
