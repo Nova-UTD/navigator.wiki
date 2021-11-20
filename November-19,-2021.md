@@ -26,6 +26,63 @@ This is where we address our first checkpoint: "A", where Navigator must localiz
 
 While the Perception team works on Checkpoint A, everyone else will be busy working on future checkpoints. For example, BPC should have path planning totally finished by the end of January-- what! And Quinn, Phu, Connor, Avery, Dylan, and Raghav will also have their hands full.
 
+```
+Avery:
+- Add storage space to Jetson
+	- Likely involves changing rootfs to SSD
+	- If not, SSD should be auto-mounted
+- Fix rosbag recording
+	- Currently sqlite throws error
+- Adjust GPS code to improve data formatting, accuracy
+
+Will:
+- Assemble a PCD map
+	- Include loop closure, chunk loading, etc...
+- Fix rosbag recording (with Avery), develop CLI tool for it
+	- Will involve writing a recording service for ZED container
+- Create a diagram of things running on the Jetson
+	- Include shared Docker volumes, devices, etc
+	
+Connor:
+- Set up the ZED SDK on the Quad
+- Add virtual network for each user
+- Transition SVL map to use GoMentum Station
+- Roll back temporary permissions
+
+Dylan:
+- Create a YouTube account
+- Create a demo/intro video for Nova
+
+Phu:
+- Make car model dimensionally accurate, within reason
+- Create web demo with car layout and key features
+
+Nikhil:
+- Implement FSM
+	- Sub to appropriate topics
+	- Get it working in the simulator
+Cristian
+- Create PID controllers for both lateral and longitudinal control
+	- Test and validate in sim
+	
+Jim
+- Generate appropriate paths based on map data, simulated conditions
+
+Egan:
+- TBD
+
+Josh:
+- Add to Safety Manager node
+- Standby
+
+Rae:
+- Create node to republish both SVL and ZED bounding boxes on same topic
+	- Write custom message to voltron_msgs
+	
+Kyle:
+- Refine localization
+	- Test in sim, then in real world
+```
 ## Announcements
 We have a lot to share!
 
