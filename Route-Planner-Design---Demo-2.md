@@ -26,15 +26,15 @@ Cases where the car cannot reach the beginning of the route should be handled, e
 The lane planner can be built directly off Autoware's [lanelet2_global_planner](https://gitlab.com/autowarefoundation/autoware.auto/AutowareAuto/-/tree/master/src/planning/lanelet2_global_planner) with modified input/outputs:
 
  * Inputs: 
-    * (**modified**) All relevant binary OSM maps
+    * (**modified**, postponed) All relevant binary OSM maps
       * This is changed from the single lanelet map from the original Autoware code
     * (unchanged) Transform tree between global and map coordinates
     * (unchanged) Current or starting pose
     * (unchanged) Goal pose
  * Outputs:
-    * (unchanged) The best series of lanelets to take. [HADMapRoute](https://gitlab.com/autowarefoundation/autoware.auto/autoware_auto_msgs/-/blob/master/autoware_auto_msgs/msg/HADMapRoute.idl)
+    * (unchanged) The best series of lanelets to take.
     * (**added**) lanes adjacent to the best route that are acceptable to take in case a lane change is needed (ex. there is an obstacle in the way)
-      * Requires new message type, containing a list of [HADMapSegments](https://gitlab.com/autowarefoundation/autoware.auto/autoware_auto_msgs/-/blob/master/autoware_auto_msgs/msg/HADMapSegment.idl) containing lanelet IDs. 
+      * Requires new message type, containing two lists of [HADMapSegments](https://gitlab.com/autowarefoundation/autoware.auto/autoware_auto_msgs/-/blob/master/autoware_auto_msgs/msg/HADMapSegment.idl) containing lanelet IDs for the route and the lane changes. 
  
 ## Limitations
 
