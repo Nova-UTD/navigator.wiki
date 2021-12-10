@@ -10,7 +10,7 @@
 
 [**📯 Demo 2: Grand Tour overview**](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
-   - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2:-Visualize-key-observations)
+   - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Visualize-key-observations)
    - Mapping
       - [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
       - [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
