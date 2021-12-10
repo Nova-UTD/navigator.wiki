@@ -27,7 +27,7 @@ From the [Demo 2 Overview], our checkpoints are:
 **F:** Navigator can control the throttle and brake autonomously, though not correctly
 - *Should drive autonomously through at least 80% of the course, by distance.*
 
-**G:** Voltron can control the throttle and brake along the entire course
+**G:** Hail Bopp can control the throttle and brake along the entire course
 
 **H:** Hail Bopp can drive through 100% of the course, safely and smoothly, 3 times consecutively
 
