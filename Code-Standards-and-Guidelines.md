@@ -85,7 +85,7 @@ will be tagged as our new release.
 - (2f) If a pull request makes a major change, the wiki should be
   updated immediately when it is merged.
 
-- (2g) Issues on Jira should be marked as "complete" only after the
+- (2g) Issues on ZenHub should be marked as "complete" only after the
   request is merged and the documentation has been updated.
 
 ## 3. Testing
@@ -168,7 +168,7 @@ will be tagged as our new release.
 - (5a) If you need to merge a "quick and dirty" change (in unusual
   circumstances only), you may make a change and create a pull request
   without testing, documentation, etc. In this case, don't delete the
-  branch and don't mark the task as done in Jira! Keep working on
+  branch and don't mark the task as done in ZenHub! Keep working on
   tests and documentation in the same branch. Once the code looks
   good, create a new pull request as per the guidelines above.
 
