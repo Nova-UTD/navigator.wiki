@@ -8,8 +8,6 @@ These are our current team roles. These aren't fixed, and might change slightly 
 
 **Firmware**: Avery Bainbridge
 
-**Mapping**: Vishvak Bandi
-
 **Perception (ML & CV)**: Ragib Arnab, Kyle Zeng
 
 **Public Relations**: Dylan Hiu
