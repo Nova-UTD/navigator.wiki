@@ -3,7 +3,7 @@ Sprint  | Dates         | Completed checkpoints
 --      | --            | --
 1       | 10/29-11/18   | *Laying foundation*
 2       | 11/19-12/9    | **A**
-3       | 12/10-12/30   | A
+3       | 12/10-1/6*   | A
 4       | 1/7-1/27      | A, **B**
 5w1     | 1/28-2/3      | A, B, **C**
 5       | 1/28-2/17     | A, B, C, **D, E**
@@ -32,3 +32,7 @@ From the [Demo 2 Overview], our checkpoints are:
 **H:** Hail Bopp can drive through 100% of the course, safely and smoothly, 3 times consecutively
 
 [Demo 2 Overview]: <Demo-2-Overview>
+
+___
+
+\* This is a 4-week sprint.
