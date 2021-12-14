@@ -76,5 +76,10 @@ Finally, the **Actuation Bridge** translates the current pose p_t within subgoal
 Here is a breakdown of how the Planning and Interface teams will likely need to work with each other. The green arrows indicate where the results of one part will be used for another. The Planning team can operate entirely in a simulator until the Interface team is ready.
 ![Swimlane](res/swimlane.png)
 
+# Structure
+The structure for our first demo is drastically simpler than the typical structure of a more feature-complete system.
+
+![Demo 1 structure](res/demo1-struct.png)
+
 # Summary
 Once all five questions are addressed, we should be able to follow a path. There are some obvious limitations to this minimal demonstration (e.g. cannot adapt to obstacles, pedestrians, manual throttle/brake) but all five "answers" can be refined in future demonstrations, and so that no work is wasted.
