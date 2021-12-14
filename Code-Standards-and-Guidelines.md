@@ -135,7 +135,7 @@ will be tagged as our new release.
 - (4d) Follow the style of our existing code. Curly braces don't need
   their own line. Variables and function names are written in
   snake_case. Class names are written in CamelCase. Everything is
-  nested under the Voltron::PackageName namespace.
+  nested under the navigator::package_name namespace.
 
 - (4e) See the "Documentation" header for guidelines concerning
   comments!
