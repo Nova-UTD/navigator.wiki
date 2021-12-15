@@ -20,7 +20,7 @@
       - [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
       - [All design pages of Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Design-of-Behavior-Planning-&-Controls)
       - Route/Global Planner: [Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs) & [Design](https://github.com/Nova-UTD/navigator/wiki/Route-Planner-Design---Demo-2)
-      - Path/Trajectory Planner: [Docs]() & [Design](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
+      - Path/Trajectory Planner: Docs (N/A) & [Design](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
       - Behavior Planner: [Docs]() & [Design](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
       - Controls: [Docs]() & [Design](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
 
