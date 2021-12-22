@@ -37,7 +37,7 @@
 - [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
 
 **Misc.**
-- [Dedicated ports](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
+- [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 
 **[Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)**
