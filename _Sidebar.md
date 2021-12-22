@@ -24,6 +24,7 @@
 - Hardware Information (Coming Soon!)
 - CAN Bus Information (Coming Soon!)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
+- [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
 
 **📯 Demo 2: Grand Tour overview**
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
