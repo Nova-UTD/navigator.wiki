@@ -15,6 +15,7 @@
 - [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
 
 **Software Design**
+- Architecture Overview (Coming Soon!)
 - Software Tools (Coming Soon!)
 - [Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
 - [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
