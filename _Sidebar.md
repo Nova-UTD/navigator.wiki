@@ -46,3 +46,6 @@
 - [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
 - [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
 - [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
+
+**Outdated or Uncategorized**
+- [Development Environment](https://github.com/Nova-UTD/navigator/wiki/Development-environment)
