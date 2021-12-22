@@ -7,11 +7,22 @@
 - [Demo 2: Grand Tour (Overview)](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
 - [Archived Pages](https://github.com/Nova-UTD/navigator/wiki/Archived-Pages)
 
-**Uncategorized**
-- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
+**Development & Simulation**
 - [Code Standards and Guidelines](https://github.com/Nova-UTD/navigator/wiki/Code-Standards-and-Guidelines)
 - [Writing and Running Tests](https://github.com/Nova-UTD/navigator/wiki/Writing-and-Running-Tests)
+- [Installation and usage](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage)
+- [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
+- [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
 
+**Software Design**
+- Software Tools (Coming Soon!)
+- [Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
+- [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
+
+**Our Vehicle (Hail Bopp)**
+- Hardware Information (Coming Soon!)
+- CAN Bus Information (Coming Soon!)
+- [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 
 **📯 Demo 2: Grand Tour overview**
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
@@ -29,22 +40,7 @@
       - Behavior Planner: Docs (N/A) & [Design](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
       - Controls: Docs (N/A) & [Design](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
 
-
-**Simulation**
-- [Installation and usage](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage)
-- [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
-- [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
-
-**Localization**
-- [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
-
-**Maps**
-- [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
-
 **Misc.**
-- [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
-- [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
-
-**[Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)**
-
-**[🔰 Demo 1: First Drive](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)**
+- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
+- [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
+- [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
