@@ -1,14 +1,19 @@
 [🏠 Home](https://github.com/Nova-UTD/navigator/wiki)
 
 **General**
-- [Team roles](https://github.com/Nova-UTD/navigator/wiki/Team-roles)
-- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
+- [Our Team](https://github.com/Nova-UTD/navigator/wiki/Team-roles)
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
+- [Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)
+- [Demo 2: Grand Tour (Overview)](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
+- Archived Pages (Coming soon)
+
+**Uncategorized**
+- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
 - [Code Standards and Guidelines](https://github.com/Nova-UTD/navigator/wiki/Code-Standards-and-Guidelines)
 - [Writing and Running Tests](https://github.com/Nova-UTD/navigator/wiki/Writing-and-Running-Tests)
 
 
-[**📯 Demo 2: Grand Tour overview**](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
+**📯 Demo 2: Grand Tour overview**
    - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
    - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Visualize-key-observations)
    - Mapping
@@ -39,8 +44,6 @@
 **Misc.**
 - [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
-
-**[Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)**
 
 **[Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)**
 
