@@ -40,16 +40,8 @@
 - [Dedicated ports](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 
-**Meeting notes**
-- [April 8, 2021](https://github.com/Nova-UTD/navigator/wiki/Planning-Group-Workshop-notes-(4-8-21))
-- [June 1, 2021](https://github.com/Nova-UTD/navigator/wiki/June-1,-2021)
-- [June 9, 2021](https://github.com/Nova-UTD/navigator/wiki/June-9,-2021)
-- [October 15, 2021](https://github.com/Nova-UTD/navigator/wiki/October-15,-2021)
-- [October 22, 2021](https://github.com/Nova-UTD/navigator/wiki/October-22,-2021)
-- [October 29, 2021](https://github.com/Nova-UTD/navigator/wiki/October-29,-2021)
-- [November 5, 2021](https://github.com/Nova-UTD/navigator/wiki/November-5,-2021)
+**[Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)**
 
-**Design Documents**
-* [Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
+**[Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)**
 
-[**🔰 Demo 1: First Drive**](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)
+**[🔰 Demo 1: First Drive](https://github.com/Nova-UTD/navigator/wiki/Demo-1.-First-Drive)**
