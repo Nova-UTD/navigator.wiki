@@ -39,7 +39,6 @@
 **Misc.**
 - [Dedicated ports](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
-- [Parts list](https://github.com/Nova-UTD/navigator/wiki/Parts-list)
 
 **Meeting notes**
 - [April 8, 2021](https://github.com/Nova-UTD/navigator/wiki/Planning-Group-Workshop-notes-(4-8-21))
