@@ -5,7 +5,7 @@
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
 - [Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)
 - [Demo 2: Grand Tour (Overview)](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
-- Archived Pages (Coming soon)
+- [Archived Pages](https://github.com/Nova-UTD/navigator/wiki/Archived-Pages)
 
 **Uncategorized**
 - [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
