@@ -3,7 +3,7 @@
 - [Perception Technical Documentation](https://github.com/Nova-UTD/navigator/wiki/Perception-Technical-Documentation)
 - [Route Planner](https://github.com/Nova-UTD/navigator/wiki/Route-Planner-Design---Demo-2)
 - [Path Planner](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
-- [Behavior Planner](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner)
+- [Behavior Planner](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
 - [Controller](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
 - [Mapping Document](https://github.com/Nova-UTD/navigator/wiki/Mapping-Technical-Document)
 - [Web dashboard](https://github.com/Nova-UTD/navigator/wiki/Visualization-and-Interfacing-Documentation)
