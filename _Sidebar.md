@@ -26,17 +26,6 @@
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
 
-**📯 Demo 2: Grand Tour overview**
-   - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
-   - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Visualize-key-observations)
-   - Mapping
-      - [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
-      - [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
-   - Perception
-      - [Object Classification](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
-   - Planning
-      - Route/Global Planner: [Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
-
 **Misc.**
 - [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
 - [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
@@ -45,3 +34,9 @@
 **Outdated or Uncategorized**
 - [Development Environment](https://github.com/Nova-UTD/navigator/wiki/Development-environment)
 - [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
+- [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
+- [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Visualize-key-observations)
+- [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
+- [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
+- [Object Classification](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
+- Route/Global Planner: [Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
