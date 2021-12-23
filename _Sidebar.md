@@ -17,7 +17,7 @@
 **Software Design**
 - Architecture Overview (Coming Soon!)
 - Software Tools (Coming Soon!)
-- [Design Documents](https://github.com/Nova-UTD/navigator/wiki/Design-documents)
+- [Component Design Documents](https://github.com/Nova-UTD/navigator/wiki/Component-Design-Documents)
 - [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 
 **Our Vehicle (Hail Bopp)**
