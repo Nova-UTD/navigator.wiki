@@ -15,7 +15,8 @@
 - [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
 - Software Tools (Coming Soon!)
 
-**[Software Design](https://github.com/Nova-UTD/navigator/wiki/Software-Design)**
+**Software Design**
+- [Architecture Overview](https://github.com/Nova-UTD/navigator/wiki/Architecture-Overview)
 - [Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planning-&-Controls)
 - [Firmware](https://github.com/Nova-UTD/navigator/wiki/Firmware)
 - [Mapping](https://github.com/Nova-UTD/navigator/wiki/Mapping)
