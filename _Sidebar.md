@@ -39,4 +39,4 @@
 - [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
 - [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
 - [Object Classification](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
-- Route/Global Planner: [Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
+- [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
