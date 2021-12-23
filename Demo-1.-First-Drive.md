@@ -2,7 +2,6 @@
 
 # Demo 1 pages
    - [Demo 0a structure](https://github.com/Nova-UTD/navigator/wiki/Demo-0a-structure)
-   - [Swimlane](https://github.com/Nova-UTD/navigator/wiki/Swimlane)
    - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
    - [PID Controller](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
    - [Test area](https://github.com/Nova-UTD/navigator/wiki/Test-area-overview)
