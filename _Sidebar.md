@@ -26,11 +26,6 @@
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
 
-**Misc.**
-- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
-- [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
-- [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
-
 **Outdated or Uncategorized**
 - [Development Environment](https://github.com/Nova-UTD/navigator/wiki/Development-environment)
 - [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
@@ -42,3 +37,6 @@
 - [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
 - [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
 - [Fall Orientation Notes](https://github.com/Nova-UTD/navigator/wiki/Fall-Orientation-notes)
+- [Hardware and software tools we use](https://github.com/Nova-UTD/navigator/wiki/Hardware-and-software-tools-we-use)
+- [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
+- [Localization overview](https://github.com/Nova-UTD/navigator/wiki/Localization-overview)
