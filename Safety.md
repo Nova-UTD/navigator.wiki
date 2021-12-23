@@ -2,3 +2,4 @@ Many safety concerns disrupt the operation of the vehicle in a way that can't be
 
 ## Safety Pages
 - [Safety Manager](https://github.com/Nova-UTD/navigator/wiki/Safety-Manager-Design)
+- [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
