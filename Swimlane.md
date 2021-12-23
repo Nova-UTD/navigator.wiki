@@ -1,1 +1,0 @@
-![Swimlane](res/swimlane.png)
