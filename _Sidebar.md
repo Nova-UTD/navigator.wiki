@@ -45,5 +45,5 @@
 - [ZED ROS2 Wrapper Outputs](https://github.com/Nova-UTD/navigator/wiki/ZED-ROS2-Wrapper-Outputs)
 - [Mapping and Data Processing Strategies](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
 - [Object Classification & Detection](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
-- [Operation Area and Expansion](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
+- [Operation Area Expansion](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
 - [PID Parameter Tuning](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
