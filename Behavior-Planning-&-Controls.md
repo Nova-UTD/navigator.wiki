@@ -1,12 +1,12 @@
 Behavior Planning & Controls (or BPC for short) is the decision logic of our vehicle. It takes in data from the perception team and outputs decisions about how the car should move - what angle we should steer to, how fast to go, whether the turn signal should be on, etc. 
 
-## Behavior Planning & Controls Pages
-- [Route Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Route-Planner-Design---Demo-2)
-- [Path Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
-- [Behavior Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
-- [Controller Design Document](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
-- [Structs for BPC Messages](https://github.com/Nova-UTD/navigator/wiki/Structs-for-BPC-Messages)
-- [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
-- [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
+## All Behavior Planning & Controls Pages
 - [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
+- [Behavior Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
+- [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
+- [Controller Design Document](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
+- [Path Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
 - [PID Parameter Tuning](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
+- [Route Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Route-Planner-Design---Demo-2)
+- [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
+- [Structs for BPC Messages](https://github.com/Nova-UTD/navigator/wiki/Structs-for-BPC-Messages)
