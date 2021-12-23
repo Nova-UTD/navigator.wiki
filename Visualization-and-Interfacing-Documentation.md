@@ -1,19 +1,5 @@
-## Visualization and Interfacing
 #### Raghav Pillai
 _The visualization sub-directory contains the frame for exploring live or recorded (ROS bag) Voltron data._
-
-### Topics
-- [Data Analysis & Statistics]
-- [3D and Map data]
-- [Designing a more intuitive layout]
-- [Core communication protocol]
-- [ROS Bag and Recorded Data]
-
-   [Data Analysis & Statistics]: <Data-Analysis-&-Statistics>
-   [3D and Map data]: <3D-and-Map-data>
-   [Designing a more intuitive layout]: <Designing-a-more-intuitive-layout>
-   [Core communication protocol]: <Core-communication-protocol>
-   [ROS Bag and Recorded Data]: <ROS-Bag-and-Recorded-Data>
 
 ## Rework of Console Logs
 Much of our new in-vehicle data visualization will still require the operator to interpret raw output data from various nodes. Our current implementation of output simply outputs all data to the output stream, leading it to be quite difficult to interpret data that matters. With this in mind, it’s imperative that we work on creating a method of passing output along easily, this being by creating a new output topic on our system. All this requires is our output to communicate the relevant data on the console topic, as well as other classification data like node group and name, as well as priority level. All of these would give the operator control to view exactly what is needed. 
