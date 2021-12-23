@@ -32,7 +32,6 @@
 - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
 - [Visualization task](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Visualize-key-observations)
 - [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
-- [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
 - [Object Classification](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
 - [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
 - [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
