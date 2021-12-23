@@ -21,7 +21,7 @@
 - [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 
 **Our Vehicle (Hail Bopp)**
-- Hardware Information (Coming Soon!)
+- Hardware Components (Coming Soon!)
 - CAN Bus Information (Coming Soon!)
 - [Flashing the Jetson](https://github.com/Nova-UTD/navigator/wiki/Flashing-the-Jetson)
 - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
