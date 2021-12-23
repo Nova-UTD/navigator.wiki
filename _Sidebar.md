@@ -13,12 +13,15 @@
 - [Installation and usage](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage)
 - [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
 - [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
-
-**Software Design**
-- Architecture Overview (Coming Soon!)
 - Software Tools (Coming Soon!)
-- [Component Design Documents](https://github.com/Nova-UTD/navigator/wiki/Component-Design-Documents)
-- [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
+
+**[Software Design](https://github.com/Nova-UTD/navigator/wiki/Software-Design)**
+- [Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planning-&-Controls)
+- [Firmware](https://github.com/Nova-UTD/navigator/wiki/Firmware)
+- [Mapping](https://github.com/Nova-UTD/navigator/wiki/Mapping)
+- [Perception](https://github.com/Nova-UTD/navigator/wiki/Perception)
+- [Safety](https://github.com/Nova-UTD/navigator/wiki/Safety)
+- [Visualization](https://github.com/Nova-UTD/navigator/wiki/Visualization)
 
 **Our Vehicle (Hail Bopp)**
 - Hardware Components (Coming Soon!)
@@ -27,6 +30,7 @@
 - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
 
 **Outdated or Uncategorized**
+- [Dedicated Network Port List](https://github.com/Nova-UTD/navigator/wiki/Dedicated-ports)
 - [Development Environment](https://github.com/Nova-UTD/navigator/wiki/Development-environment)
 - [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
 - [Health Monitor](https://github.com/Nova-UTD/navigator/wiki/Safety-&-Health-Monitor-Node)
