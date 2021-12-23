@@ -5,3 +5,8 @@ Behavior Planning & Controls (or BPC for short) is the decision logic of our veh
 - [Path Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
 - [Behavior Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
 - [Controller Design Document](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
+- [Structs for BPC Messages](https://github.com/Nova-UTD/navigator/wiki/Structs-for-BPC-Messages)
+- [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
+- [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
+- [Approaches to Behavior Planning & Controls](https://github.com/Nova-UTD/navigator/wiki/Approaches-to-Behavior-Planning-&-Controls)
+- [PID Parameter Tuning](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
