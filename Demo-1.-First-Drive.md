@@ -1,10 +1,9 @@
 *This was originally written on Nov. 25, 2020. I've done my best to revise where appropriate. -Will*
 
 # Demo 1 pages
-   - [Demo 0a structure](https://github.com/Nova-UTD/navigator/wiki/Demo-0a-structure)
-   - [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
-   - [PID Controller](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
-   - [Test area](https://github.com/Nova-UTD/navigator/wiki/Test-area-overview)
+- [Demo 0a structure](https://github.com/Nova-UTD/navigator/wiki/Demo-0a-structure)
+- [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
+- [PID Controller](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
 
 # Our goal: Point A to Point B
 **Assumptions**
