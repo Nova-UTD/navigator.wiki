@@ -50,7 +50,23 @@ We should focus only on the above goals. Everything else is beyond the scope of 
 ###### Target architecture of Demo 2.
 
 # Timeline
-See our [timeline page].
+Here is our timeline:
+Sprint  | Dates         | Completed checkpoints
+--      | --            | --
+1       | 10/29-11/18   | *Laying foundation*
+2       | 11/19-12/9    | **A**
+3       | 12/10-1/6*   | A
+4       | 1/7-1/27      | A, **B**
+5w1     | 1/28-2/3      | A, B, **C**
+5       | 1/28-2/17     | A, B, C, **D, E**
+6       | 2/18-3/10     | A, B, C, D, E, **F**
+7       | 3/11-3/31     | A, B, C, D, E, F, **G**
+8       | 4/1-4/21      | A, B, C, D, E, F, G, **H**
+9       | 4/22-4/29     | *Testing week*
+
+___
+
+\* This is a 4-week sprint.
 
 # Checkpoints
 These are major steps along our path to the completion of Demo 2. Checkpoints are *not necessarily ordered*, so any checkpoint can be completed before another one. The checkpoints are:
@@ -76,5 +92,3 @@ These are major steps along our path to the completion of Demo 2. Checkpoints ar
 
 ### Change log
 10/30: Add Checkpoint H, link to timeline. WSH.
-
-[timeline page]: <Demo-2-Timeline>
