@@ -2,3 +2,6 @@ Our project uses a point cloud map to localize our vehicle in the world. Creatin
 
 ## Mapping Pages
 - [Mapping Document](https://github.com/Nova-UTD/navigator/wiki/Mapping-Technical-Document)
+- [Mapping and Data Processing Strategies](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
+- [Mapping tasks](https://github.com/Nova-UTD/navigator/wiki/Operation-area-expansion)
+- [Creating a 3D map](https://github.com/Nova-UTD/navigator/wiki/Creating-a-3D-map)
