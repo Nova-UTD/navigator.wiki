@@ -2,3 +2,6 @@ Firmware works with the nitty-gritty details of our vehicle so the rest of the s
 
 ## Firmware Pages
 - [Firmware Design Docs](https://github.com/Nova-UTD/navigator/wiki/Firmware-Design-Docs)
+- Hardware Components (Coming Soon!)
+- CAN Bus Information (Coming Soon!)
+- [LIDAR Interface](https://github.com/Nova-UTD/navigator/wiki/LIDAR-Interface)
