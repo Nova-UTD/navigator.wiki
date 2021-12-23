@@ -40,3 +40,4 @@
 - [Mapping Strategies and Problems](https://github.com/Nova-UTD/navigator/wiki/Mapping-and-Data-Processing-Strategies)
 - [Object Classification](https://github.com/Nova-UTD/navigator/wiki/Object-Classification-&-Detection)
 - [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)
+- [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
