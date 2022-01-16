@@ -1,5 +1,3 @@
-# Global Route Planner Design
-
 ## Overview
 
 The route planner oversees map level navigation. Rather than generating a single path, it evaluates all nearby lanelets for routing cost: Lanelets close to the destination are given a low cost, while lanelets far from the destination are given a high cost. The route planner may internally keep track of a single route, but this does not need to be provided. Route costs are relative to the current position for easy comparison: a positive-costed lanelet is further away from the current position while a negative-costed lanelet is closer.
