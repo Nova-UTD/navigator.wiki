@@ -6,7 +6,7 @@ Costs are assigned to each "nearby" lanelet that can reach the destination. "Nea
 
 ## Example
 
-![Example diagram for lanelet costs](https://github.com/Nova-UTD/navigator/raw/b31e3a64e7e4234a3dc551ad10c9f9a3271c80af/Route_Planner_Design___Demo_2/route_costs_example.png)
+![Example diagram for lanelet costs](res/route_costs_example.png)
 
 In this example, all lanes near the car have been assigned a route cost based on the start and goal: 
   * Moving from the current lane to itself (lane 2 to lane 2) does not impact distance from route, so it is assigned a zero 
