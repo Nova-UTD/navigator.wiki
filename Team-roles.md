@@ -2,8 +2,6 @@ These are our current team roles. These aren't fixed, and might change slightly 
 
 **Behavior Planning & Controls**: Egan Johnson, Nikhil Narvekar, Jim Moore, Cristian Cruz
 
-**Education and Outreach**: Quinn Loach
-
 **Faculty Advisor**: Justin Ruths
 
 **Firmware**: Avery Bainbridge
