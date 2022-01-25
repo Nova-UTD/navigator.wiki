@@ -6,4 +6,4 @@ Teammates! Add and edit pages as you please. You can either do so here in GitHub
 
 # Recent updates
 - Add [January 24 meeting notes](https://github.com/Nova-UTD/navigator/wiki/Jan-24,-2022)
-- Add [January 14 meeting notes](https://github.com/Nova-UTD/navigator/wiki/January-14,-2021)
+- Add [January 14 meeting notes](https://github.com/Nova-UTD/navigator/wiki/Janu-14,-2021)
