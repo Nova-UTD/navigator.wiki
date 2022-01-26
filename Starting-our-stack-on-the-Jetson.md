@@ -28,7 +28,16 @@ get_python_api.py  README.txt                samples                            
 3. Reload the Docker daemon to pull from the SSD: `$ sudo systemctl restart docker`
 
 
-4. Now start our Navigator image, which handles everything but the ZED camera: `$ /home/main/navigator_start.bash`
+4. Now start our Navigator image and launch our main launchfile, which handles everything but the ZED camera:
+```
+main@voltron:~$ /home/main/navigator_start.bash 
+root@voltron:/opt/ws# cd ../ws_vol/
+root@voltron:/opt/ws_vol# ls
+Dockerfile  Dockerfile_Jetson  LICENSE  README.md  build  data  hw  install  log  main.launch.py  param  rosdep.sh  src
+root@voltron:/opt/ws_vol# . install/setup.bash
+root@voltron:/opt/ws_vol# ros2 launch main.launch.py
+...
+```
    - This will start a shell session inside Navigator's Docker container
    - If you didn't restart the Docker daemon above, you'll get an error later on like:
 ```
@@ -40,3 +49,26 @@ Status: Downloaded newer image for wheitman/vde:latest
 docker: Error response from daemon: layer does not exist.
 See 'docker run --help'.
 ```
+
+5. In a new tab/session, start our separate ZED Docker image:
+```
+$ cd /home/data/zed-docker
+~/data/zed-docker$ ./zed_start.bash
+Running ZED container inside /home/main/data/zed-docker
+root@voltron:/opt/ws_vol# . install/setup.bash
+root@voltron:/opt/ws_vol# ros2 launch zed_wrapper zed2.launch.py
+```
+
+which should give:
+```
+[INFO] [launch]: All log files can be found below /root/.ros/log/2022-01-26-18-24-02-822146-voltron-44
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [62]
+[INFO] [zed_wrapper-2]: process started with pid [63]
+...
+[zed_wrapper-2] 1643221443.075627434 [zed2.zed_node] [INFO] ***** STARTING CAMERA *****
+[zed_wrapper-2] 1643221443.075653707 [zed2.zed_node] [INFO] SDK Version: 3.6.0 - Build 33396_48fd1d3b
+[zed_wrapper-2] 1643221443.087219501 [zed2.zed_node] [INFO] *** CAMERA OPENING ***
+...
+```
+
