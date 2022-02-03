@@ -1,4 +1,6 @@
-# Path Planner Design
+# Motion Planner Design
+
+Note: prior to the adoption of a new design proposal in January 2022, this was referred to as the *Path Planner*.
 
 ### Introduction
 
@@ -21,7 +23,7 @@ Since we consider all paths, regardless of whether they will cause a crash or no
 
 ##### Paths should be continuous and smooth
 
-The usage of cubic spline curves to represent the paths ensures that the path planner can only generate continuous and smooth paths. We use cubic splines to ensure the existence of the first three derivatives of the curve.
+The usage of cubic spline curves to represent the paths ensures that the Motion Planner can only generate continuous and smooth paths. We use cubic splines to ensure the existence of the first three derivatives of the curve.
 
 The cost function penalizes paths with very high curvature, which would make the car swerve a lot. Also, when deciding on a new path, we account for how similar the generated paths are to the old path, to penalize sudden swerving here as well.
 
@@ -45,7 +47,7 @@ The cost function takes all these scenarios into account, so paths that have the
 
 This fulfills the requirement that the behavior planner can use the set of generated paths and their costs to make an informed decision on what to do next. If the behavior planner did not have access to the path cost information, it would have no way of knowing the danger levels of each path.
 
-If the minimum cost of all paths is above a certain threshold, the Path Planner will raise an alert with the Safety Manager. This would mean that every path is unsafe in some way.
+If the minimum cost of all paths is above a certain threshold, the Motion Planner will raise an alert with the Safety Manager. This would mean that every path is unsafe in some way.
 
 ### Mechanisms
 

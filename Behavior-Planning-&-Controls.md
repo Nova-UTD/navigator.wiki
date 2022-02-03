@@ -7,7 +7,7 @@ Our Behavior Planning & Controls team is currently working off of our [demo 1 de
 - [Behavior Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Overview)
 - [Behavior Planner Initial Research](https://github.com/Nova-UTD/navigator/wiki/Behavior-Planner-Initial-Research)
 - [Controller Design Document](https://github.com/Nova-UTD/navigator/wiki/Controller-Design)
-- [Path Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Path-Planner-(Lane-Planner))
+- [Motion Planner Design Document](Motion-Planner.md)
 - [PID Parameter Tuning](https://github.com/Nova-UTD/navigator/wiki/PID-Parameter-Tuning)
 - [Route Planner Design Document](https://github.com/Nova-UTD/navigator/wiki/Route-Planner-Design---Demo-2)
 - [Route Planner Docs](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs)

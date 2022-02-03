@@ -23,7 +23,7 @@
 
 **Output**
 - Will publish current state after FSM run as a ROS message
-- Will send goal position, velocity, and global route to path planner
+- Will send goal position, velocity, and global route to the motion planner
 
 **Process**
 1. FSM initially starts at the lane-keeping state.
@@ -59,7 +59,7 @@ Functions are mutually exclusive and cannot be true at same time.
 **To Be Explored**
 Egan brought up valid concerns over handling traffic. The case most relevant to our demo is right-of-way. Our current approach would wait until no other cars are at the intersection/sign (no obstacles detected), but in real life a driver would yield to drivers who reached before him. 
 
-Technically, the path planner's output isn't required as input for the FSM. We could use it, but I don't really see how it would help improve correctness. This could be something we look into as well.
+Technically, the motion planner's output isn't required as input for the FSM. We could use it, but I don't really see how it would help improve correctness. This could be something we look into as well.
 
 
 
