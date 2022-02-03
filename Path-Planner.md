@@ -1,16 +1,16 @@
 # Path Planner Documentation
 
-Note: prior to the adoption of a new design proposal in January 2022, "Path Planner" may refer to the [Motion Planner](Motion-Planner.md).
+Note: prior to the adoption of a new design proposal in January 2022, "Path Planner" may refer to the [Motion Planner](https://github.com/Nova-UTD/navigator/wiki/Motion-Planner/).
 
 ## Introduction
 
 The role of the Path Planner is to generate a representative set of space-only paths for a large horizon and cost those paths based on safety and routing cost. Let's unpack that statement:
  * `representative set`: There are infinitely many ways the vehicle can move. Representative means that each "option" the vehicle could take is represented by a single path. For instance, driving straight through an intersection would be an "option", and would have one path down the center of the lane rather than many paths representing all the different possibilities of swerving or driving at the edge of the lane. 
- * `space-only paths`: Each path describes an "option" on how the vehicle can move through space, and does not care about velocity or orientation. These options do not need to be consistent with the physical capabilities of the car: they may, for instance, demand a lane change is made by immediately jumping from one lane to another without traveling through the intervening space, so long as those lanes are adjacent. It is the [Motion Planner](Motion-Planner.md)'s role to make sure the car's trajectory is viable.
+ * `space-only paths`: Each path describes an "option" on how the vehicle can move through space, and does not care about velocity or orientation. These options do not need to be consistent with the physical capabilities of the car: they may, for instance, demand a lane change is made by immediately jumping from one lane to another without traveling through the intervening space, so long as those lanes are adjacent. It is the [Motion Planner](https://github.com/Nova-UTD/navigator/wiki/Motion-Planner/)'s role to make sure the car's trajectory is viable.
  * `large horizon`: Paths represent a high-level view of where the car is going, and so can be extended farther in distance while still using reasonable computational resources than the more resource-intensive Motion Planner. This means that we can use the path planner to weed out the most likely long-term risks. 
  * `cost those paths`: related to the reasoning for `large horizon`, each path is assigned values (costs) that represent its viability, with a high-cost path being undesirable. Costs, especially routing costs, may be negative.
     * `safety cost`: The presence of obstacles in the road or risky operations like lane changes and left turns.
-    * `routing cost`: Attach a routing cost based on the [Global Route Planner's](Global-Planner-Docs.md) output, where the lower the cost the more the path takes us toward the destination.
+    * `routing cost`: Attach a routing cost based on the [Global Route Planner's](https://github.com/Nova-UTD/navigator/wiki/Global-Planner-Docs/) output, where the lower the cost the more the path takes us toward the destination.
 
 ## Implementation
 
