@@ -1,0 +1,43 @@
+# Synopsis:
+
+***
+
+As SVL is unfortunately being sunsetted, the need for a new simulation platform has arisen. We will keep the current SVL instance on the Quad as a backup, however CARLA will be the only supported simulation medium for Nova from now on.
+
+_Please contact the virtualization engineer if you run into any issues following these instructions._
+
+**It is recommended that you read through the instructions first before attempting to follow along.**
+
+
+***
+# Starting the CARLA simulator:
+
+First, please note that CARLA is mostly terminal driven, whereas SVL was more GUI/Web driven. The tradeoff here is that while SVL is simple and accessible, CARLA is a little more complicated but also incredibly robust. I have attached the official CARLA documentation at the top of this page so that you may get a better idea of what CARLA can do.
+
+With that being said, unlike SVL there is not an executable to run to start the simulation instance, instead you must:
+
+1. Start a new terminal instance. Navigate to CARLA, located in `/opt/carla-simulator`.
+2. Issue `./CarlaUE4.sh` to start a new CARLA instance.
+3. From here you will start in _spectator view._ You can navigate the city using `WASD` and the mouse. 
+4. There are multiple example scripts within the CARLA library you can run by navigating to `PythonAPI\examples` in another terminal window. (I.E. issuing `python3 generate_traffic.py` generates 30 vehicles and a couple pedestrians.) 
+
+***
+
+## Simulating a single vehicle:
+
+Like SVL, CARLA supports simulating a single vehicle in a loaded map. To do this:
+
+1. Start a new CARLA instance and in another terminal window navigate to PythonAPI/examples and run the `manual_control.py` script with `python3 manual_control.py`
+2. There will be instructions on how to control the vehicle in the terminal window.
+3. CARLA has a lot of neat features when testing single vehicle simulations, such as radar visualization, autopilot, visualization of specific sensors and simulation recording.
+
+***
+
+* The `PythonAPI/util/config.py` file allows for more configuration options. If there are certain config changes you would like to make, please let the virtualization engineer know. See the `config.py` file for options.
+
+***
+
+# CARLA, ROS2, and You:
+
+ROS support for CARLA documentation is extensive. I am dropping it [here](https://carla.readthedocs.io/projects/ros-bridge/en/latest/) for your reference in case you run into any shenanigans.
+
