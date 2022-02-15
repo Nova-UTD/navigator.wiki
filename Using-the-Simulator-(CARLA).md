@@ -68,4 +68,7 @@ _(Note: I had to change a line in bridge.py, `CARLA_VERSION = "0.9.13"` from som
 From here we are ready to start the simulation:
 
 1. In another terminal window, navigate to navigator and run `ros2 launch main.launch.py`
+2. Navigate back to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over. In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the intersection. (You will not know this unless you have looked at the SVL sim you built earlier to gauge where on the intersection the car will be).
+3. Draw the "2D Goal Pose" in the same way you drew the estimate, somewhere else on the map. This is where you would like the car to stop.
+4.The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the screen and giving the car a little gas with the up-arrow key. Watch how the car moves in RViz as well as in CARLA.
 
