@@ -41,3 +41,19 @@ Like SVL, CARLA supports simulating a single vehicle in a loaded map. To do this
 
 ROS support for CARLA documentation is extensive. I am dropping it [here](https://carla.readthedocs.io/projects/ros-bridge/en/latest/) for your reference in case you run into any shenanigans.
 
+Like SVL, ROS2 implementation allows for gathering of sensor data as well as object data like transforms, traffic light status, visualization markers, collision and lane invasion. CARLA's ROS2 implementation also allows for some neat things, such as a PCL recorder, used to create point cloud maps from data captured from simulations, as well as custom object spawning.
+
+This also allows us to run Navigator.
+
+***
+
+## Running the ROS Bridge:
+
+1. Similar to SVL, we need RVIZ2 in order to visualize ROS data. Start RVIZ before launching CARLA or the stack.
+2. CARLA uses its own bridge for ROS2. Start CARLA with `./CarlaUE4.sh` in the CARLA root folder.
+3?. (I am unsure if the python path is user dependent, on your first time doing this run the following commands just to be safe:
+
+```
+export CARLA_ROOT=/opt/carla-simulator
+export PYTHONPATH=$PYTHONPATH:$CARLA_ROOT/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg:$CARLA_ROOT/PythonAPI/carla
+```
