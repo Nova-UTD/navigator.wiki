@@ -49,7 +49,7 @@ This also allows us to run Navigator.
 
 ## Running the ROS Bridge:
 
-1. Similar to SVL, we need RVIZ2 in order to visualize ROS data. Start RVIZ before launching CARLA or the stack.
+1. Similar to SVL, we need RVIZ2 in order to visualize ROS data. Start RVIZ before launching CARLA or the stack by running `rviz2`.
 2. CARLA uses its own bridge for ROS2. Start CARLA with `./CarlaUE4.sh` in the CARLA root folder.
 3?. (I am unsure if the python path is user dependent, on your first time doing this run the following commands just to be safe:
 
@@ -57,3 +57,7 @@ This also allows us to run Navigator.
 export CARLA_ROOT=/opt/carla-simulator
 export PYTHONPATH=$PYTHONPATH:$CARLA_ROOT/PythonAPI/carla/dist/carla-0.9.13-py3.7-linux-x86_64.egg:$CARLA_ROOT/PythonAPI/carla
 ```
+4. Source your workspace using `source ./carla-ros-bridge/install/setup.bash`
+_(Note: I had to change a line in bridge.py, `CARLA_VERSION = "0.9.13"` from something else to "0.9.13" to force the bridge to run. This may cause conflicts. If we update CARLA this line will need to be changed too.)_
+5. Start the bridge with `ros2 launch carla_ros_bridge carla_ros_bridge.launch.py`.
+
