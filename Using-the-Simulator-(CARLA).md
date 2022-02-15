@@ -60,4 +60,5 @@ export PYTHONPATH=$PYTHONPATH:$CARLA_ROOT/PythonAPI/carla/dist/carla-0.9.13-py3.
 4. Source your workspace using `source ./carla-ros-bridge/install/setup.bash`
 _(Note: I had to change a line in bridge.py, `CARLA_VERSION = "0.9.13"` from something else to "0.9.13" to force the bridge to run. This may cause conflicts. If we update CARLA this line will need to be changed too.)_
 5. Start the bridge with `ros2 launch carla_ros_bridge carla_ros_bridge.launch.py`.
+6. In another terminal window, navigate to navigator and run `ros2 launch main.launch.py`
 
