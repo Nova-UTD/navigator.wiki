@@ -17,7 +17,18 @@ This should produce something like:
 [INFO] [1645631993.616481805] [sim_bridge_node]: Spawning ego vehicle (vehicle.audi.etron) @ Transform(Location(x=-64.644844, y=24.471010, z=0.600000), Rotation(pitch=0.000000, yaw=0.159198, roll=0.000000))
 ```
 
-3. Run the rest of our stack. The sim_bridge will publish sensor data just as if you were driving on campus, and it will similary accept commands from our [standard topics](https://github.com/Nova-UTD/navigator/wiki/Topic-and-transform-structure)
+3. Run the rest of our stack. The sim_bridge will publish sensor data just as if you were driving on campus, and it will similary accept commands from our [standard topics](https://github.com/Nova-UTD/navigator/wiki/Topic-and-transform-structure). As of writing, our custom bridge publishes:
+
+- GNSS (GPS)
+- IMU
+- Front and rear Lidar (not fully functional)
+- Front  RGB camera
+- Front depth camera
+- CARLA ground truths for
+    - Car's odometry (position, orientation, speed)
+    - CARLA virtual bird's-eye camera (/carla/birds_eye_rgb)
+
+*The most up-to-date information on our bridge's capabilities* can be found [at the top of the script itself](https://github.com/Nova-UTD/navigator/blob/dev/src/interface/sim_bridge/sim_bridge/sim_bridge_node.py#L3).
 
 ## Extras
 - You can control our ego vehicle with `ros2 run manual_control manual_control_node`
