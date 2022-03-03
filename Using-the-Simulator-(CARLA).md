@@ -33,6 +33,11 @@ This should produce something like:
 ## Extras
 - You can control our ego vehicle with `ros2 run manual_control manual_control_node`
    - At the moment, this only supports keyboard control through NoMachine or similar, ***not SSH***.
+   - If you get a "pynput" error, try running `pip3 install pynput`.
 - You can change a number of simulation settings by editing our script's contants ([here](https://github.com/Nova-UTD/navigator/blob/fd05a57a46f286961956ea35986c0107a786acdf/src/interface/sim_bridge/sim_bridge/sim_bridge_node.py#L27)).
    - Don't forget to rebuild the package or use `colcon build --symlink-install` (recommended).
    - ROS param support in the works.
+
+## Troubleshooting
+- If you get a "pynput" error, try running `pip3 install pynput`.
+- If you get a CARLA segmentation fault, it's likely you just need to restart CARLA. This will be fixed... eventually.
