@@ -40,4 +40,4 @@ This should produce something like:
 
 ## Troubleshooting
 - If you get a "pynput" error, try running `pip3 install pynput`.
-- If you get a CARLA segmentation fault, it's likely you just need to restart CARLA. This will be fixed... eventually.
+- If you get a CARLA segmentation fault, it's likely you just need to restart CARLA. This will be fixed... eventually. This should only happen after starting the bridge 10 times or so, and should not happen while the bridge is running.
