@@ -1,7 +1,7 @@
 ***
 # Starting RVIZ2
 
-1) RVIZ2 should be started first. In a new terminal window, run source /install/setup.bash
+1) RVIZ2 should be started first. In a new terminal window, run `source /install/setup.bash`
 
 2) Run `rviz2`
 
