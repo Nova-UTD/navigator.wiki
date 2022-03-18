@@ -13,7 +13,7 @@
 
 To start CARLA, run: 
 
-1) `/home/share/carla/CarlaUE4.sh -RenderOffscreen` to start a new CARLA instance.
+1) `./home/share/carla/CarlaUE4.sh -RenderOffscreen` to start a new CARLA instance.
 
 The -RenderOffScreen flag is self explanatory. Remove this if you want to vizualive the vehicle on the map.
 
