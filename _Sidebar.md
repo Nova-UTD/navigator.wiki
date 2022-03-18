@@ -15,7 +15,7 @@
 - [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
 - [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
 - [Using the Simulator (CARLA)](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-(CARLA))
-- [Using the Simulator in a VM (CARLA)](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-(CARLA)-Abridged)
+- [Using the Simulator in a VM (CARLA)](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-in-a-VM-(CARLA))
 - Software Tools (Coming Soon!)
 
 **Software Design**
