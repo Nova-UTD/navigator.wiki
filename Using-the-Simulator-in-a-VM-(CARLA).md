@@ -1,9 +1,11 @@
 ***
 # Starting RVIZ2
 
-1) RVIZ2 should be started first. In a new terminal window, run `rviz2`
+1) RVIZ2 should be started first. In a new terminal window, run source /install/setup.bash
 
-2) Navigate to file, then open config. Choose a configuration file in the share folder or your own. There is a file with Will's name in `share` that is known to work.
+2) Run `rviz2`
+
+3) Navigate to file, then open config. Choose a configuration file in the share folder or your own. There is a file with Will's name in `share` that is known to work.
 
 ***
 
