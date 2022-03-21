@@ -19,6 +19,8 @@ To start CARLA, run:
 
 The -RenderOffScreen flag is self explanatory. Remove this if you want to vizualive the vehicle on the map.
 
+If CARLA gived you a SIGFAULT error attach the `-carla-rpc-port=N` where N = your favorite port number.
+
 ***
 
 # Running the bridge:
