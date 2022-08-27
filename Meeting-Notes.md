@@ -1,5 +1,6 @@
 Notes from every Nova meeting will be posted here: 
 
+- [August 22, 2022 (Kickoff)](https://github.com/Nova-UTD/navigator/wiki/August-27,-2022-(Kickoff))
 - [February 14, 2022](https://github.com/Nova-UTD/navigator/wiki/Feb-14,-2022)
 - [January 24, 2022](https://github.com/Nova-UTD/navigator/wiki/Jan-24,-2022)
 - [January 14, 2022](https://github.com/Nova-UTD/navigator/wiki/Jan-14,-2022)
