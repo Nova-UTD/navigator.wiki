@@ -4,7 +4,7 @@ This wiki holds information only useful to our team. If you're a member of the p
 
 Teammates! Add and edit pages as you please. You can either do so here in GitHub or by cloning our wiki like a normal Git repo: `git clone https://github.com/Nova-UTD/navigator.wiki.git`.
 
-## [Meeting notes]
+## [Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)
 
 # Recent updates
 - Update [simulation instructions](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-(CARLA))
