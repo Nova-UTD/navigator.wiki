@@ -1,7 +1,6 @@
 [🏠 Home](https://github.com/Nova-UTD/navigator/wiki)
 
 **General**
-- Using This Wiki (Coming Soon!)
 - [Demo 2: Grand Tour (Overview)](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
 - [Our Team](https://github.com/Nova-UTD/navigator/wiki/Team-roles)
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
