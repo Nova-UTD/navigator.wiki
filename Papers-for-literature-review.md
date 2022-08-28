@@ -3,6 +3,7 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 ## Perception
 
 ## State Estimation
+- [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
 
 ## Behavior Planning
 
