@@ -10,6 +10,8 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - Centimeter-level accuracy on the KITTI dataset using only cameras-- what!?
 
 ## Behavior Planning
+- [Towards artificial situation awareness by autonomous vehicles](https://www.sciencedirect.com/science/article/pii/S2405896317318839)
+   - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
 
 ## Controls
 
