@@ -10,9 +10,11 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - Centimeter-level accuracy on the KITTI dataset using only cameras-- what!?
 
 ## Behavior Planning
+- [A probabilistic model for estimating driver behaviors and vehicle trajectories in traffic environments](https://ieeexplore.ieee.org/abstract/document/5625262). 
+   - Models an entire traffic situation with a probabilistic network approach that claims to account for the complex interaction between other vehicles. Useful for both traffic prediction and possibly decision making, and seems pretty flexible. 
+   - Cites a similar paper focused only on decision-making [here](https://api.semanticscholar.org/CorpusID:11536780).
 - [Towards artificial situation awareness by autonomous vehicles](https://www.sciencedirect.com/science/article/pii/S2405896317318839)
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
-
 ## Controls
 
 ## General/miscellaneous
