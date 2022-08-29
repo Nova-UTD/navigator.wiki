@@ -1,7 +1,7 @@
 [🏠 Home](https://github.com/Nova-UTD/navigator/wiki)
 
 **General**
-- *[Papers for literature review](https://github.com/Nova-UTD/navigator/wiki/Papers-for-literature-review)*
+- **[Papers for literature review](https://github.com/Nova-UTD/navigator/wiki/Papers-for-literature-review)**
 - [Demo 2: Grand Tour (Overview)](https://github.com/Nova-UTD/navigator/wiki/Demo-2-Overview)
 - [Our Team](https://github.com/Nova-UTD/navigator/wiki/Team-roles)
 - [Learning resources](https://github.com/Nova-UTD/navigator/wiki/Learning-resources)
