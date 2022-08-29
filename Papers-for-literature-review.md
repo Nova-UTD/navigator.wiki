@@ -5,6 +5,7 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 
 ## State Estimation
 - [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
+- [ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras](https://www.semanticscholar.org/paper/ORB-SLAM2%3A-An-Open-Source-SLAM-System-for-Stereo%2C-Mur-Artal-Tard%C3%B3s/877a0ce8bc0457837e7c43dd0eb99e11ba4d84d6)
 
 ## Behavior Planning
 
