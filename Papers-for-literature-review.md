@@ -10,6 +10,8 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - Centimeter-level accuracy on the KITTI dataset using only cameras-- what!?
 
 ## Behavior Planning
+- [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
+    - Worth a read before reading other papers: doesn't present research of its own but lists the types of models currently published.
 - [A probabilistic model for estimating driver behaviors and vehicle trajectories in traffic environments](https://ieeexplore.ieee.org/abstract/document/5625262). 
    - Models an entire traffic situation with a probabilistic network approach that claims to account for the complex interaction between other vehicles. Useful for both traffic prediction and possibly decision making, and seems pretty flexible. 
    - Cites a similar paper focused only on decision-making [here](https://api.semanticscholar.org/CorpusID:11536780).
