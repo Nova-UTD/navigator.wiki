@@ -8,6 +8,8 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - It's a neat idea, and particle filters have a long use with state estimation, but their results look... kinda bad.
 - [ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D Cameras](https://www.semanticscholar.org/paper/ORB-SLAM2%3A-An-Open-Source-SLAM-System-for-Stereo%2C-Mur-Artal-Tard%C3%B3s/877a0ce8bc0457837e7c43dd0eb99e11ba4d84d6)
    - Centimeter-level accuracy on the KITTI dataset using only cameras-- what!?
+- [Robust and Precise Vehicle Localization Based on Multi-Sensor Fusion in Diverse City Scenes](https://ieeexplore.ieee.org/document/8461224)
+   - Fuses RTK GNSS (cm-accuracte GNSS with correction data) and Lidar odom (NDT, ICP, etc)
 
 ## Behavior Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
