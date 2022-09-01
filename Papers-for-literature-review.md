@@ -22,8 +22,12 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 ## Controls
 
 ## Simulation
--[Adaptive Stress Testing for Autonomous Vehicles](https://ieeexplore.ieee.org/abstract/document/8500400)
+- [Adaptive Stress Testing for Autonomous Vehicles](https://ieeexplore.ieee.org/abstract/document/8500400) 
     - Read this one first as it introduces AST for AVs most of which use a similar approach as in the article (MCTS/DRL)
+- [How Do We Fail? Stress Testing Perception in Autonomous Vehicles](https://arxiv.org/pdf/2203.14155.pdf) 
+    - - Perception Adaptive Stress Testing: Adaptive stress testing for LIDAR systems in adverse weather conditions. Validates and stresses LIDAR-based perception. PAST seeks out the most likely failure scenarios via MCTS. Applies disturbances using a physics-based data augmentation technique for simulating LiDAR point clouds in adverse weather conditions.
+- [Finding Failures in High-Fidelity Simulation using Adaptive Stress Testing and the Backward Algorithm](https://arxiv.org/abs/2107.12940v1) 
+    - - Another AST implementation. To improve efficiency, it uses a backward algorithm to adapt low-fidelity AST simulation implementations to high-fidelity. Interesting and impressive implementation.
 
 
 ## General/miscellaneous
