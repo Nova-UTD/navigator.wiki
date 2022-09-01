@@ -22,9 +22,8 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 ## Controls
 
 ## Simulation
-- [Adaptive Stress Testing for Autonomous Vehicles]
-(https://ieeexplore.ieee.org/abstract/document/8500400)
-    - Read this one first as it introduces AST for AV's most of which use a similar approach as in the article (MCTS/DRL)
+-[Adaptive Stress Testing for Autonomous Vehicles](https://ieeexplore.ieee.org/abstract/document/8500400)
+    - Read this one first as it introduces AST for AVs most of which use a similar approach as in the article (MCTS/DRL)
 
 
 ## General/miscellaneous
