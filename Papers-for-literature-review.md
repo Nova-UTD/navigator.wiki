@@ -21,6 +21,8 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
 ## Controls
 
+## Simultaion
+
 ## General/miscellaneous
 - [MP3: A Unified Model to Map, Perceive, Predict and Plan](https://arxiv.org/abs/2101.06806)
 - [Learning from All Vehicles](https://arxiv.org/pdf/2203.11934.pdf)
