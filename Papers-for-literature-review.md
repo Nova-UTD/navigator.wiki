@@ -11,7 +11,7 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 - [Robust and Precise Vehicle Localization Based on Multi-Sensor Fusion in Diverse City Scenes](https://ieeexplore.ieee.org/document/8461224)
    - Fuses RTK GNSS (cm-accuracte GNSS with correction data) and Lidar odom (NDT, ICP, etc)
 
-## Behavior Planning
+## Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
     - Worth a read before reading other papers: doesn't present research of its own but lists the types of models currently published.
 - [A probabilistic model for estimating driver behaviors and vehicle trajectories in traffic environments](https://ieeexplore.ieee.org/abstract/document/5625262). 
@@ -19,7 +19,10 @@ Below are the papers that we have found interesting and compelling. Everyone sho
    - Cites a similar paper focused only on decision-making [here](https://api.semanticscholar.org/CorpusID:11536780).
 - [Towards artificial situation awareness by autonomous vehicles](https://www.sciencedirect.com/science/article/pii/S2405896317318839)
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
+
 ## Controls
+
+## Hardware
 
 ## Simulation
 - [Adaptive Stress Testing for Autonomous Vehicles](https://ieeexplore.ieee.org/abstract/document/8500400) 
