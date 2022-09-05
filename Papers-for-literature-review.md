@@ -2,6 +2,15 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 
 ## Perception
 - [VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection](https://arxiv.org/abs/1711.06396)
+- [Pseudo-LiDAR from Visual Depth Estimation:
+Bridging the Gap in 3D Object Detection for Autonomous Driving](https://arxiv.org/pdf/1812.07179)
+  - Narrows the gap between image-based and lidar-based 3D object detection
+- [PSEUDO-LIDAR++:
+ACCURATE DEPTH FOR 3D OBJECT DETECTION IN
+AUTONOMOUS DRIVING](https://arxiv.org/pdf/1906.06310)
+  - Improvement on pseudo-lidar framework, with better methods for stereo depth prediction and depth debiasing. Better performance on longer distance detection.
+- [Depth Coefficients for Depth Completion](https://arxiv.org/pdf/1903.05421)
+  - Addresses a method to avoid artifacts in depth prediction which can help object detection. Talks about 16 ring lidar.
 
 ### State Estimation
 - [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
