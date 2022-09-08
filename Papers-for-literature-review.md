@@ -11,6 +11,9 @@ AUTONOMOUS DRIVING](https://arxiv.org/pdf/1906.06310)
   - Improvement on pseudo-lidar framework, with better methods for stereo depth prediction and depth debiasing. Better performance on longer distance detection.
 - [Depth Coefficients for Depth Completion](https://arxiv.org/pdf/1903.05421)
   - Addresses a method to avoid artifacts in depth prediction which can help object detection. Talks about 16 ring lidar.
+- [Back to the Feature: Learning Robust Camera Localization from Pixels to Pose](https://www.semanticscholar.org/reader/01460c9fa85d030f1789ad65513d22380e58fcb2)
+  - Recorded accuracy in neighborhood of 5-10cm (though as high as 30cm).
+  - Recall (in this case, the portion of time where localization was within 5cm and 5 degrees rotation error) was 75%.
 
 ### State Estimation
 - [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
