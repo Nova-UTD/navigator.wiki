@@ -19,6 +19,7 @@ AUTONOMOUS DRIVING](https://arxiv.org/pdf/1906.06310)
    - Centimeter-level accuracy on the KITTI dataset using only cameras-- what!?
 - [Robust and Precise Vehicle Localization Based on Multi-Sensor Fusion in Diverse City Scenes](https://ieeexplore.ieee.org/document/8461224)
    - Fuses RTK GNSS (cm-accuracte GNSS with correction data) and Lidar odom (NDT, ICP, etc)
+- [3D Monte Carlo Localization with Efficient Distance Field Representation for Automated Driving in Dynamic Environments](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9304679)
 
 ## Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
