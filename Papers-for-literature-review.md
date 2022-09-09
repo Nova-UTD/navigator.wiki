@@ -50,3 +50,6 @@ AUTONOMOUS DRIVING](https://arxiv.org/pdf/1906.06310)
 - [MP3: A Unified Model to Map, Perceive, Predict and Plan](https://arxiv.org/abs/2101.06806)
 - [Learning from All Vehicles](https://arxiv.org/pdf/2203.11934.pdf)
   - This is the paper from the 2021 winners of the CARLA Challenge
+- [Learning by Cheating](https://arxiv.org/pdf/1912.12294.pdf)
+  - This was featured on the CARLA Leaderboard docs
+  - The "starter kit" is [here](https://github.com/bradyz/2020_CARLA_challenge/)
