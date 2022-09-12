@@ -45,6 +45,7 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
 - [Safe, Multi-agent, Reinforcement Learning for Autonomous Driving](https://arxiv.org/pdf/1610.03295.pdf). 
    - I found this really helpful for understanding how ML can be applied to autonomous vehicles. The first part of the paper gives a nice overview of different categories of planners that use a Markov decision process, and the rest of it gives a new approach that allows for safe multiagent planning.
+- [Interactive article on how Gaussian belief propagation works](https://gaussianbp.github.io/)
 ## Controls
 
 ## Hardware
