@@ -17,6 +17,11 @@ AUTONOMOUS DRIVING](https://arxiv.org/pdf/1906.06310)
   - Improvement on pseudo-lidar framework, with better methods for stereo depth prediction and depth debiasing. Better performance on longer distance detection.
 - [Depth Coefficients for Depth Completion](https://arxiv.org/pdf/1903.05421)
   - Addresses a method to avoid artifacts in depth prediction which can help object detection. Talks about 16 ring lidar.
+- [Efficient Stereo Depth Estimation for Pseudo LiDAR: 
+A Self-Supervised Approach Based on Multi-Input ResNet 
+Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
+  - Instead of using lidar, use stereo camera right and left images to predict depth using a network in an unsupervised manner. A good contender since it is easy to understand and efficient without using lidar.
+
 
 ### State Estimation
 - [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
