@@ -1,7 +1,13 @@
 Below are the papers that we have found interesting and compelling. Everyone should read through these. We will conduct a detailed comparison of individual methods as a team during the w/o **September 19.**
 
 ## Perception
+
+### 3D Object Detection
 - [VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection](https://arxiv.org/abs/1711.06396)
+- [PointPillars: Fast Encoders for Object Detection from Point Clouds](https://arxiv.org/pdf/1812.05784)
+  - Well known, fast object detector. A strong candidate to be used as a standalone detector.
+
+### Depth Completion/Prediction
 - [Pseudo-LiDAR from Visual Depth Estimation:
 Bridging the Gap in 3D Object Detection for Autonomous Driving](https://arxiv.org/pdf/1812.07179)
   - Narrows the gap between image-based and lidar-based 3D object detection
