@@ -38,13 +38,26 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
 ## Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
     - Worth a read before reading other papers: doesn't present research of its own but lists the types of models currently published.
-- [A probabilistic model for estimating driver behaviors and vehicle trajectories in traffic environments](https://ieeexplore.ieee.org/abstract/document/5625262). 
+- [A probabilistic model for estimating driver behaviors and vehicle trajectories in traffic environments](https://ieeexplore.ieee.org/abstract/document/5625262).
    - Models an entire traffic situation with a probabilistic network approach that claims to account for the complex interaction between other vehicles. Useful for both traffic prediction and possibly decision making, and seems pretty flexible. 
    - Cites a similar paper focused only on decision-making [here](https://api.semanticscholar.org/CorpusID:11536780).
+- [A Behavioral Planning Framework for Autonomous Driving]
+(https://www.ri.cmu.edu/pub_files/2014/6/IV2014-Junqing-Final.pdf)
+   - Uses an approach called PCB (Prediction and Cost Function) that essentially looks at a wide candidate space of possible behaviors before selecting the best behavior based on route progress, comfort, safety, and fuel consumption. 
+- [Tackling Real-World Autonomous Driving using Deep Reinforcement
+Learning]
+(https://arxiv.org/pdf/2207.02162.pdf)
+   - Interesting approach that uses reinforcement learning to predict both steering angle and acceleration. Basically a black box that takes localization/perception data and uses it for all planning. Might not work out for us but could providing interesting insights on predictive motion planning.
+- [Reinforcement Learning for Behavior Planning of Autonomous Vehicles in Urban Scenarios] (https://www.proquest.com/docview/2572558029?pq-origsite=gscholar&fromopenview=true)
+   - Long read and recent paper, but has an interesting approach to behavior planning. Essentially, it combines heuristic rules (like ours) with reinforcement learning over real human behaviors to generate a complete BP predictor. Haven't gotten all the way through it yet, but I think that if we can get the necessary training data a system like this could be feasible.
+- [Behavior Planning of Autonomous Cars with Social Perception] (https://www.researchgate.net/publication/335497671_Behavior_Planning_of_Autonomous_Cars_with_Social_Perception)
+   - MPC and inverse reinforcement learning
 - [Towards artificial situation awareness by autonomous vehicles](https://www.sciencedirect.com/science/article/pii/S2405896317318839)
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
 - [Safe, Multi-agent, Reinforcement Learning for Autonomous Driving](https://arxiv.org/pdf/1610.03295.pdf). 
    - I found this really helpful for understanding how ML can be applied to autonomous vehicles. The first part of the paper gives a nice overview of different categories of planners that use a Markov decision process, and the rest of it gives a new approach that allows for safe multiagent planning.
+- [Interaction-Aware Behavior Planning for Autonomous Vehicles Validated with Real Traffic Data] (https://arxiv.org/pdf/2101.05985.pdf)
+   - Another paper that uses Markov and Monte-Carlo for behavior planning.
 - [Interactive article on how Gaussian belief propagation works](https://gaussianbp.github.io/)
 - [An argument for more computational and less human-inspired methods for AI in general](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
 ## Controls
