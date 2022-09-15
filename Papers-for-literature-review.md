@@ -47,7 +47,7 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
    - Interesting approach that uses reinforcement learning to predict both steering angle and acceleration. Basically a black box that takes localization/perception data and uses it for all planning. Might not work out for us but could providing interesting insights on predictive motion planning.
 - [Reinforcement Learning for Behavior Planning of Autonomous Vehicles in Urban Scenarios](https://www.proquest.com/docview/2572558029?pq-origsite=gscholar&fromopenview=true)
    - Long read and recent paper, but has an interesting approach to behavior planning. Essentially, it combines heuristic rules (like ours) with reinforcement learning over real human behaviors to generate a complete BP predictor. Haven't gotten all the way through it yet, but I think that if we can get the necessary training data a system like this could be feasible.
-- [Behavior Planning of Autonomous Cars with Social Perception] (https://www.researchgate.net/publication/335497671_Behavior_Planning_of_Autonomous_Cars_with_Social_Perception)
+- [Behavior Planning of Autonomous Cars with Social Perception](https://www.researchgate.net/publication/335497671_Behavior_Planning_of_Autonomous_Cars_with_Social_Perception)
    - MPC and inverse reinforcement learning
 - [Towards artificial situation awareness by autonomous vehicles](https://www.sciencedirect.com/science/article/pii/S2405896317318839)
    - Attempts to simplify full prediction of other vehicle trajectories into just the information needed to make a decision. Somewhat oriented around aircraft, but the framework of discrete stochastic transition states with temporal distributions may be useful. 
