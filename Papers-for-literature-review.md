@@ -64,7 +64,7 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
 ## Simulation
 - [Adaptive Stress Testing for Autonomous Vehicles](https://ieeexplore.ieee.org/abstract/document/8500400) 
     - Read this one first as it introduces AST for AVs most of which use a similar approach as in the article (MCTS/DRL)
-- [Adaptive Stress Testing for Autonomous Vehicles](https://arxiv.org/pdf/2004.04293.pdf)
+- [The Adaptive Stress Testing Formulation](https://arxiv.org/pdf/2004.04293.pdf)
     - Also useful for understanding AST
 - [How Do We Fail? Stress Testing Perception in Autonomous Vehicles](https://arxiv.org/pdf/2203.14155.pdf) 
     -  Perception Adaptive Stress Testing: Adaptive stress testing for LIDAR systems in adverse weather conditions. Validates and stresses LIDAR-based perception. PAST seeks out the most likely failure scenarios via MCTS. Applies disturbances using a physics-based data augmentation technique for simulating LiDAR point clouds in adverse weather conditions.
