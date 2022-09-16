@@ -70,6 +70,10 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
     -  Perception Adaptive Stress Testing: Adaptive stress testing for LIDAR systems in adverse weather conditions. Validates and stresses LIDAR-based perception. PAST seeks out the most likely failure scenarios via MCTS. Applies disturbances using a physics-based data augmentation technique for simulating LiDAR point clouds in adverse weather conditions.
 - [Finding Failures in High-Fidelity Simulation using Adaptive Stress Testing and the Backward Algorithm](https://arxiv.org/abs/2107.12940v1) 
     - Another AST implementation. To improve efficiency, it uses a backward algorithm to adapt low-fidelity AST simulation implementations to high-fidelity. Interesting and impressive implementation.
+- [Development of ADAS perception applications in ROS and “Software-In-the-Loop” validation with CARLA simulator](https://scindeks-clanci.ceon.rs/data/pdf/1821-3251/2020/1821-32512001040S.pdf)
+    - This honestly doesn't have much substance in terms of new approaches we can take to SIL testing, but it's definitely a good read that has a high level overview of simulation and the entire stack. They use basically the exact same stack that we use. 
+- [Autonomous Vehicles Testing Methods Review](https://www.researchgate.net/profile/Fenghua-Zhu/publication/311919670_Autonomous_vehicles_testing_methods_review/links/60936d40a6fdccaebd0de572/Autonomous-vehicles-testing-methods-review.pdf)
+    - This goes over a high level overview of implementing traffic scenarios. This puts an emphasis on Model-based testing (MBT) and Rapid control prototyping (RCP). Collecting data from our simulation should also be of upmost importance, as we should be able to consistently reproduce issues that we find. There's also a good section on hardware in the loop testing that's worth a read. 
 
 
 ## General/miscellaneous
