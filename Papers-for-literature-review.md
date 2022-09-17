@@ -34,6 +34,17 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
 - [Back to the Feature: Learning Robust Camera Localization from Pixels to Pose](https://www.semanticscholar.org/reader/01460c9fa85d030f1789ad65513d22380e58fcb2)
   - Recorded accuracy in neighborhood of 5-10cm (though as high as 30cm).
   - Recall (in this case, the portion of time where localization was within 5cm and 5 degrees rotation error) was 75%.
+- [Fast Odometry and Scene Flow from RGB-D Cameras based on
+Geometric Clustering](https://vision.in.tum.de/_media/spezial/bib/jaimez_et_al_vosf_2017.pdf)
+  - Uses RGB Camera data to jointly provide both odometry and scene flow
+  - https://www.youtube.com/watch?v=Nt-N4Fd7FZ0 It looks promising, but I'm not sure how it would integrate well with our current approaches. Speculating a way we can maybe take some information from the models used and feed it into our state estimator melting pot, enabling us to have both more accurate state estimation and scene flow information.
+  - It is worth noting that we can try to start with optical flow first, which is the 2D version. Even before that, we can start with just 2D classification and tracking 
+  - https://ui.adsabs.harvard.edu/abs/2021PatRe.11407861Z/abstract is a good starting place to learn about optical and scene flow, following up with   - https://vision.in.tum.de/research/sceneflow Helpful to read more up on scene flow
+
+
+
+
+https://vision.in.tum.de/_media/spezial/bib/jaimez_et_al_vosf_2017.pdf
 
 ## Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
