@@ -23,6 +23,14 @@ Encoder](https://arxiv.org/ftp/arxiv/papers/2205/2205.08089.pdf)
   - Instead of using lidar, use stereo camera right and left images to predict depth using a network in an unsupervised manner. A good contender since it is easy to understand and efficient without using lidar.
 
 
+### Object Tracking
+- [Learning To Track With Object Permanence](https://openaccess.thecvf.com/content/ICCV2021/html/Tokmakov_Learning_To_Track_With_Object_Permanence_ICCV_2021_paper.html)
+  - I believe object permanence is a great place to start, or at least to familiarize ourselves with. We might be able to apply some elements from this paper/concept to build upon our future strong 3D object detection models.
+  - https://arxiv.org/abs/2204.01784 This paper is quite a bit more complicated, but it is worth taking a brief look at. For now, the paper linked above would still be great for our base understanding.
+- [Joint Multi-Object Detection and Tracking with Camera-LiDAR Fusion for Autonomous Driving](https://arxiv.org/abs/2204.01784)
+  - I believe this is also useful for the prior point about building off of our 3D object models because we can analyze their joint architecture, or even use their joint architecture as a whole just to test it out.
+
+
 ### State Estimation
 - [New Monte Carlo Localization Using Deep Initialization: A Three-Dimensional LiDAR and a Camera Fusion Approach](https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069965.pdf)
    - It's a neat idea, and particle filters have a long use with state estimation, but their results look... kinda bad.
@@ -41,10 +49,6 @@ Geometric Clustering](https://vision.in.tum.de/_media/spezial/bib/jaimez_et_al_v
   - It is worth noting that we can try to start with optical flow first, which is the 2D version. Even before that, we can start with just 2D classification and tracking 
   - https://ui.adsabs.harvard.edu/abs/2021PatRe.11407861Z/abstract is a good starting place to learn about optical and scene flow, following up with   - https://vision.in.tum.de/research/sceneflow Helpful to read more up on scene flow
 
-
-
-
-https://vision.in.tum.de/_media/spezial/bib/jaimez_et_al_vosf_2017.pdf
 
 ## Planning
 - [A Survey on Motion Prediction of Pedestrians and Vehicles for Autonomous Driving](https://ieeexplore.ieee.org/abstract/document/9559998) 
