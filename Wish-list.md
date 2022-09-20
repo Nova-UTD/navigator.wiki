@@ -9,3 +9,4 @@ This is a running list of all the items that we either *need* or *want.*
 
 - Onboard computer: [AStuff Spectra 2](https://autonomoustuff.com/products/astuff-spectra-2)
    - Price: ???
+   - Alternative: [MXC-6600](https://www.adlinktech.com/Products/Industrial_PCs_Fanless_Embedded_PCs/ExpandableFanlessEmbeddedComputers/MXC-6600_Series?lang=en)
