@@ -1,21 +1,6 @@
----
-layout: default
-title: Simulation
-nav_order: 5
----
-
-# Simulation overview
-{: .no_toc }
 
 *Maintained by Connor Scally*
 
-## Table of contents
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
 
 Before demonstrating our codebase on the vehicle, in the real world, we must first test our stack in a virtual one. The following documentation outlines essential CARLA usage and syntax, to allow for simulating our stack in a virtual enviroment. 
 
