@@ -9,7 +9,7 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 - https://carla.org/
 - https://carla.readthedocs.io/en/latest/
 
-## Simulation Enviroment
+## Simulation Environment
 
  * Prerequisites:
 
@@ -25,7 +25,7 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
 * Launching CARLA:
 
-    1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag. If you are on a unix system, the command will look like this:
+    1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag. If you are on a Unix system, the command will look like this:
 
     ```
     $ /home/share/carla/CarlaUE4.sh -RenderOffscreen
