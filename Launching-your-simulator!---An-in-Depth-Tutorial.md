@@ -1,162 +1,103 @@
-# Synopsis:
+---
+layout: default
+title: Simulation
+nav_order: 5
+---
+
+# Simulation overview
+{: .no_toc }
+
+*Maintained by Connor Scally*
+
+## Table of contents
+{: .no_toc .text-delta }
+
+1. TOC
+{:toc}
+
+---
+
+Before demonstrating our codebase on the vehicle, in the real world, we must first test our stack in a virtual one. The following documentation outlines essential CARLA usage and syntax, to allow for simulating our stack in a virtual enviroment. 
+
+Nova utilizes CARLA for virtualization. For further information on CARLA, and to learn more about advanced usage, please see the following links: 
+
+- https://carla.org/
+- https://carla.readthedocs.io/en/latest/
+
+## Simulation Enviroment
+
+ * Prerequisites:
+
+    1. CARLA Simulator: Please follow the instructions in the above links to install CARLA on your chosen operating system
+    2. Navigator: Please see our GitHub page for the latest releases of Navigator
+    3. RVIZ (Or an equivalent ROS visualizer: The download page for RVIZ is here: http://wiki.ros.org/rviz
+    4. ROS2: The download page for ROS2 is here: https://docs.ros.org/en/foxy/index.html 
+    5. Dependencies for the above: Self-explanatory, Navigator comes with most of what you need, CARLA may not, do not forget to check!
 
 
 
-**As many have be unable to get SVL or a simulation instance going yet, I have written a short tutorial on how to do so. Please contact the virtualization engineer if you run into any issues following these instructions.**
+## Launching the simulator & running Navigator:
 
-**_Please read this article in it's entirety before starting. Do not enact these instructions during your first read-through or you will have to restart. Trust me, I am saving you from yourself._**
+* Launching CARLA:
 
+    1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag. If you are on a unix system, the command will look like this:
 
-***
+    ```
+    $ /home/share/carla/CarlaUE4.sh -RenderOffscreen
+    ```
 
-
-## Installing and Sourcing Your Workspace:
-
-1. Clone Navigator to your home directory or wherever will be most convenient for you. There is an instance of our stack in the share folder but I would not recommend using that one _for now_ as it is outdated.
-2. Install Colcon if it hasn’t already been installed by using: 
-```
-apt update
-apt install python3-colcon-common-extensions
-```
- 3. Boost should also already be installed but double check with:
-```
-apt install libboost-all-dev
-```
-
-From here we want to install and build the LGSVL bridge
-
-4.  First run:
-
-```
-source /opt/ros/foxy/setup.bash
-```
-
-and 
-
-```
-apt update
-apt install ros-$foxy-lgsvl-bridge
-```
-
-This will source your workspace and install the bridge as well.
-
-It would be best practice here to start a new terminal instance but it is not required:
-
-5. To install the ROS2 LGSVL Bridge, run:
-
-```
- git clone https://github.com/lgsvl/ros2-lgsvl-bridge.git
-```
-
-6.  Source once again if you haven't already done so with: 
-```
-source /opt/ros/foxy/setup.bash
-```
-7.  Additionally, select the correct branch for our ROS2 distro by using:
-```
-cd ros2-lgsvl-bridge
-git checkout foxy-devel
-```
-8. Finally, build using this command:
-```
-colcon build --cmake-args '-DCMAKE_BUILD_TYPE=Release'
-```
-
-This is all that should be necessary for setting up the ROS2 Bridge for SVL. I referenced [this](https://www.svlsimulator.com//docs/system-under-test/ros2-bridge/#2.-building-source-code.) document in case something I have written does not work for you.
+ - The "RenderOffscreen" flag hides the rendering window, which saves some resources. See [here](https://carla.readthedocs.io/en/latest/start_quickstart/#command-line-options) for more details
 
 
+* Launching RVIZ:
 
-***
+    1. Open a new terminal instance and source the setup script via a command like: `. navigator/install/setup.bash `
+    2. Run: `rviz2'
+    3. Select File followed by Open Config Select default.rviz from the share folder. It is recommended that you have your own copy of this as well             for your own configuration.
+    
+* Launching the stack:
 
+    1. Open a new terminal window.
 
-## Creating and Using a Simulation in SVL
+    2. Navigate to the root directory of Navigator.
 
-### Launching SVL
+    3. Run `source /install/setup.bash` (if you have bash sourcing ROS automatically (see below), that works too)
 
-1.  First, SVL is known to break sometimes. In the event that when opening the executable, SVL crashes, please let the Virtualization Engineer know.
+    4. Run `ros2 launch carla.launch.py`
 
-2. SVL can be started by navigating to the installation in `/home/share/svl` and either executing `simulator` with the console or by double clicking.
+    5. Check RVIZ and terminal output. The sim_bridge will publish sensor data just as if you were driving on campus, and it will similary accept commands      from our [standard topics](https://github.com/Nova-UTD/navigator/wiki/Topic-and-transform-structure). As of writing, our custom bridge publishes:
 
-3. If you have not created an SVL account yet, the window that has now appeared will prompt you to do so. SVL unfortunately will not affiliate you with the rest of the Nova team, so resource sharing is not implemented. This tutorial will be updated if that is ever added to SVL. 
+    - GNSS (GPS)
+    - IMU
+    - Front and rear Lidar (not fully functional)
+    - Front  RGB camera
+    - Front depth camera
+    - CARLA ground truths for
+    - Car's odometry (position, orientation, speed)
+    - CARLA virtual bird's-eye camera (/carla/birds_eye_rgb)
 
-4. It is **_Highly_** recommended that you add `svl` and your `navigator` (or whatever you named the stack when you cloned it) to then sidebar of your file explorer (Bookmark). You will thank yourself for it later.
-
-### Creating Vehicles
-
-5. When you are finished setting up an account with SVL, navigate to the vehicles pane under `Library.` (If it is empty install one or more from the store.) Click into whichever vehicle you would like (repeat steps 5 - 6 for all of your vehicles) and click the transmission icon on the right of the `sensor configurations` label. 
-
-6. Choose `Add new configuration`, name it whatever (I chose NovaSim) and select ROS2 Bridge. Select `Upload Sensor Configuration` on the `Configurator` tab and upload `Nova Sim.json` found in the share folder. This file will be update as the Virtualization Engineer adds more hardware to the vehicle. You can also upload your own. From here choose save.
-
-### Creating Simulations
-
-7.  Navigate to the `Simulations` panel on the far left and select `Add New.` Name your simulation and set cluster to test. Leave all other values default.
-
-8.  Under `Test Case`, Runtime template should be set to `Random Traffic` unless you had a reason similar to the former. You will know if you need to change these values. Choose `Borregas Ave` as the map for now, and whichever vehicle you would like as long as you have set up the configuration for it. Of course, leave all other values default. Choose `Nova Sim` as the configuration (Or something else if you named it something different than what the .json file is titled.)
-
-9.  Autopilot should be set to `Autoware.auto` and leave the `Bridge Connection` value the same. (This is subject to change, tutorial will be updated if this occurs.)
-
-10.  Launch the simulation you created and **Take note/Memorize where the car is on the intersection! This will be important for our 2D Pose Estimate later**
+    *The most up-to-date information on our bridge's capabilities* can be found [at the top of the script itself](https://github.com/Nova-UTD/navigator         /blob/dev/src/interface/sim_bridge/sim_bridge/sim_bridge_node.py#L3).
 
 
-***
+## Using the Simulator:
 
+- You can control our ego vehicle with `ros2 run manual_control manual_control_node`
+   - At the moment, this only supports keyboard control through NoMachine or similar, ***not SSH***.
+   - If you get a "pynput" error, try running `pip3 install pynput`.
+- You can change a number of simulation settings by editing our script's contants ([here](https://github.com/Nova-UTD/navigator/blob/fd05a57a46f286961956ea35986c0107a786acdf/src/interface/sim_bridge/sim_bridge/sim_bridge_node.py#L27)).
+   - Don't forget to rebuild the package or use `colcon build --symlink-install` (recommended).
+   - ROS param support in the works.
 
-## Starting the Simulation:
+## Troubleshooting:
 
-Congratulations! If you have followed these steps without any problems, we are somehow still not finished. Hooray!
-If you have not fallen asleep by now, we are finally reaching the best part of this tutorial. This section will need to be followed **_every_** time that you plan on creating a simulation instance. (So pay attention!)
+- If you get a "pynput" error, try running `pip3 install pynput`.
+- If you get a CARLA segmentation fault, it's likely you just need to restart CARLA. This will be fixed... eventually. This should only happen after starting the bridge 10 times or so, and should not happen while the bridge is running.
+- If CARLA gives you a SIGFAULT error attach the -carla-rpc-port=N where N = your favorite (Not in use) port number.
 
-1. If you have not needed to follow the above steps, disregard this step. Otherwise, it would be best practice now to close all instances of Terminal, SVL, or your web browser. 
+## Sourcing Foxy Automatically in Bash:
 
-2.  Open a terminal instance and source setup. Then run:
-```
-rviz2
-```
-
-This, as I am sure will come as a surprise, opens Rviz. (Wow!)
-
-3.  At this point, select `File` followed by `Open Config` Select `default.rviz` from the share folder. It is recommended that you have your own copy of this as well. 
-
-4.  Rviz will occupy it's own terminal pane, so open another one and issue this command to source the bridge workspace:
-```
-source /opt/ros/foxy/setup.bash
-```
-
-5.  To start the LGSVL Bridge, run:
-```
-lgsvl_bridge
-```
-
-6.  Create yet ANOTHER terminal instance to source our stack by using:
-```
-cd navigator (or wherever you cloned the stack, it should really be in your home directory.)
-source install/setup.bash
-```
-7.  To launch the stack, issue:
-```
-ros2 launch main.launch.py
-```
-
-8.  Start SVL using the executable from the share folder (/share/svl), choose a simulation, and select "Run Simulation." Do not hit the play button at the bottom yet.
-
-9.  Navigate _back_ to RViz. You should see the pointcloud and lanelet visualized in RViz at this point. If not, log out and start over.
-In RViz, choose "2D Pose Estimate" and draw where you believe the car is on the intersection. (You will not know this unless you have looked at the SVL sim you built earlier to gauge where on the intersection the car will be).
-
-10.  Draw the "2D Goal Pose" in the same way you drew the estimate, somewhere else on the map. This is where you would like the car to stop.
-
-
-To recap:
-
-* Step 1 - Launch Rviz and load a config file
-* Step 2 - Launch the Bridge
-* Step 3 - Launch the stack
-* Step 4 - Draw Estimate
-* Step 5 - Draw Goal Pose
-* Step 6 - Start Sim
-* Step 7 - ?????????
-* Step 8 - Profit
-
-11.  The last step is simply to start the simulation. With everything running at this point, it is as easy as hitting the play button at the bottom of the SVL Simulation screen and giving the car a little gas with the up-arrow key. Watch how the car moves in RViz as well as in SVL.
-
-
-***
+1. Open your terminal
+2. Write the command --> `gedit ~/.bashrc` (or nano, whatever really)
+3. Go under the last line line and write --> ```source /opt/ros/foxy/setup.bash```
+4. Save and exit
+5. Now with every new shell you open, it will source automatically
