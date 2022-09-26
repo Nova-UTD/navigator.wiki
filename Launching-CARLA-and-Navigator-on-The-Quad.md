@@ -23,6 +23,12 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
 ## Launching the simulator & running Navigator:
 
+* If you need to build Navigator:
+
+1. Clone your chosen branch anywhere you want to keep Navigator
+2. Go to the root directory of Navigator and run `colcon build` (If this is your first time building this instance, run the command with the `--symlink-install` flag)
+3. Wait for the build to finish
+
 * Launching CARLA:
 
     1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag:
