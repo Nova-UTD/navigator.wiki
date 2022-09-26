@@ -7,7 +7,7 @@ Teammates! Add and edit pages as you please. You can either do so here in GitHub
 ## [Meeting notes](https://github.com/Nova-UTD/navigator/wiki/Meeting-Notes)
 
 # Recent updates
-- Further updated [simulation instructions](https://github.com/Nova-UTD/navigator/wiki/Launching-CARLA-and-Navigator-on-The-Quad) and deleted extraneous pages (09/28 - cscally)
+- Further updated [simulation instructions](https://github.com/Nova-UTD/navigator/wiki/Launching-CARLA-and-Navigator-on-The-Quad) and deleted extraneous pages
 - Update [simulation instructions](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-(CARLA))
 - Add [Feb 14 meeting notes](https://github.com/Nova-UTD/navigator/wiki/Feb-14,-2022)
 - Add [January 24 meeting notes](https://github.com/Nova-UTD/navigator/wiki/Jan-24,-2022)
