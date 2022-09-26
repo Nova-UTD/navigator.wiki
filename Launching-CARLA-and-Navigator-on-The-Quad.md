@@ -11,7 +11,7 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
 ## Simulation Environment
 
- * Prerequisites:
+ * Prerequisites: (if you are a member of Nova working on the Quad, disregard this section)
 
     1. CARLA Simulator: Please follow the instructions in the above links to install CARLA on your chosen operating system
     2. Navigator: Please see our GitHub page for the latest releases of Navigator
@@ -36,8 +36,8 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
 * Launching RVIZ:
 
-    1. Open a new terminal instance and source the setup script via a command like: `. navigator/install/setup.bash `
-    2. Run: `rviz2'
+    1. Open a new terminal instance and source the setup script with `source /opt/ros/foxy/setup.bash`
+    2. Write: `rviz2' to terminal
     3. Select File followed by Open Config Select default.rviz from the share folder. It is recommended that you have your own copy of this as well             for your own configuration.
     
 * Launching the stack:
