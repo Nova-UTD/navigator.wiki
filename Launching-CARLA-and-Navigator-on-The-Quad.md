@@ -25,7 +25,8 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
 * Launching CARLA:
 
-    1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag. If you are on a Unix system, the command will look like this:
+    1. Your first step should be to navigate to your CARLA directory and launch CARLA with the CARLAUE4.sh script with the -RenderOffScreen flag:
+
 
     ```
     $ /home/share/carla/CarlaUE4.sh -RenderOffscreen
@@ -38,7 +39,7 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
     1. Open a new terminal instance and source the setup script with `source /opt/ros/foxy/setup.bash`
     2. Write: `rviz2' to terminal
-    3. Select File followed by Open Config Select default.rviz from the share folder. It is recommended that you have your own copy of this as well             for your own configuration.
+    3. Select File followed by Open Config Select default.rviz from the share folder. It is recommended that you have your own copy of this as well for your own configuration.
     
 * Launching the stack:
 
@@ -50,7 +51,7 @@ Nova utilizes CARLA for virtualization. For further information on CARLA, and to
 
     4. Run `ros2 launch carla.launch.py`
 
-    5. Check RVIZ and terminal output. The sim_bridge will publish sensor data just as if you were driving on campus, and it will similary accept commands      from our [standard topics](https://github.com/Nova-UTD/navigator/wiki/Topic-and-transform-structure). As of writing, our custom bridge publishes:
+    5. Check RVIZ and terminal output. The sim_bridge will publish sensor data just as if you were driving on campus, and it will similarly accept commands from our [standard topics](https://github.com/Nova-UTD/navigator/wiki/Topic-and-transform-structure). As of writing, our custom bridge publishes:
 
     - GNSS (GPS)
     - IMU
