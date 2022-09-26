@@ -13,10 +13,7 @@
 - [Writing and Running Tests](https://github.com/Nova-UTD/navigator/wiki/Writing-and-Running-Tests)
 - [Installation and usage](https://github.com/Nova-UTD/navigator/wiki/Simulator-installation-and-usage)
 - [Logging into the Quad Remote Simulator](https://github.com/Nova-UTD/navigator/wiki/Logging-in-to-the-Quad-Remote-Simulator)
-- [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-your-simulator!---An-in-Depth-Tutorial)
-- [Using the Simulator (CARLA)](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-(CARLA))
-- [Using the Simulator in a VM (CARLA)](https://github.com/Nova-UTD/navigator/wiki/Using-the-Simulator-in-a-VM-(CARLA))
-- Software Tools (Coming Soon!)
+- [Running the Simulator](https://github.com/Nova-UTD/navigator/wiki/Launching-CARLA-and-Navigator-on-The-Quad)
 
 **Software Design**
 - [Architecture Overview](https://github.com/Nova-UTD/navigator/wiki/Architecture-Overview)
