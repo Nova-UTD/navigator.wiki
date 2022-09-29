@@ -8,6 +8,7 @@ Below are the papers that we have found interesting and compelling. Everyone sho
   - Well known, fast object detector. A strong candidate to be used as a standalone detector.
 
 ### Depth Completion/Prediction
+- [Sparse Fuse Dense: Towards High Quality 3D Detection with Depth Completion](https://arxiv.org/pdf/2203.09780.pdf)
 - [Pseudo-LiDAR from Visual Depth Estimation:
 Bridging the Gap in 3D Object Detection for Autonomous Driving](https://arxiv.org/pdf/1812.07179)
   - Narrows the gap between image-based and lidar-based 3D object detection
