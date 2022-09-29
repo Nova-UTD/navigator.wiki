@@ -3,6 +3,7 @@ Below are the papers that we have found interesting and compelling. Everyone sho
 ## Perception
 
 ### 3D Object Detection
+- [Sparse Fuse Dense: Towards High Quality 3D Detection with Depth Completion](https://arxiv.org/pdf/2203.09780.pdf)
 - [VoxelNet: End-to-End Learning for Point Cloud Based 3D Object Detection](https://arxiv.org/abs/1711.06396)
 - [PointPillars: Fast Encoders for Object Detection from Point Clouds](https://arxiv.org/pdf/1812.05784)
   - Well known, fast object detector. A strong candidate to be used as a standalone detector.
